@@ -1,0 +1,129 @@
+@model IEnumerable<Sectorum.Controllers.NamedStarAdminRow>
+@using System.Linq
+
+@{
+    ViewBag.Title = "Moderate Named Stars";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Named Stars</h1>
+</div>
+
+<form id="moderationToken" class="d-none">
+    @Html.AntiForgeryToken()
+</form>
+<div id="moderationMessage" class="alert d-none" role="status"></div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">No named stars have been claimed.</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-sm align-middle">
+            <thead>
+                <tr>
+                    <th>Galaxy / Star</th>
+                    <th>Display Name</th>
+                    <th>Player</th>
+                    <th>Purchase</th>
+                    <th>Billing</th>
+                    <th>Moderation</th>
+                    <th>Created</th>
+                    <th>Return Credit</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var star in Model)
+                {
+                    <tr id="named-star-@star.NamedStarID">
+                        <td>
+                            <strong>@(string.IsNullOrWhiteSpace(star.GalaxyName) ? "Galaxy " + star.GalaxyID : star.GalaxyName)</strong><br />
+                            <small class="text-muted">@star.StarIdentifier · Grid (@star.Col, @star.Row) · @star.SpectralClass</small>
+                        </td>
+                        <td>
+                            <strong>@star.DisplayName</strong>
+                            @if (!string.IsNullOrWhiteSpace(star.ModerationNote))
+                            {
+                                <br /><small class="text-muted">@star.ModerationNote</small>
+                            }
+                        </td>
+                        <td>@star.PlayerNameAtNaming<br /><small class="text-muted">User #@star.UserID</small></td>
+                        <td>#@star.PurchaseID</td>
+                        <td><span class="badge bg-secondary">@star.BillingStatus</span></td>
+                        <td><span class="badge @(star.ModerationStatus == "Approved" ? "bg-success" : star.ModerationStatus == "Hidden" ? "bg-warning text-dark" : "bg-dark")">@star.ModerationStatus</span></td>
+                        <td>@star.CreatedDate.ToString("g")</td>
+                        <td class="text-center">
+                            <input class="form-check-input return-credit" type="checkbox" aria-label="Return a naming credit if this star is revoked" />
+                        </td>
+                        <td>
+                            <div class="btn-group-vertical btn-group-sm">
+                                <button type="button" class="btn btn-outline-primary" onclick="editNamedStar(@star.NamedStarID, this)">Edit Name</button>
+                                @if (star.ModerationStatus == "Approved")
+                                {
+                                    <button type="button" class="btn btn-warning" onclick="moderateNamedStar(@star.NamedStarID, 'Hide')">Hide</button>
+                                }
+                                @if (star.ModerationStatus == "Hidden" && star.Active && star.BillingStatus == "funded")
+                                {
+                                    <button type="button" class="btn btn-success" onclick="moderateNamedStar(@star.NamedStarID, 'Restore')">Restore</button>
+                                }
+                                @if (star.ModerationStatus != "Revoked")
+                                {
+                                    <button type="button" class="btn btn-danger" onclick="revokeNamedStar(@star.NamedStarID, this)">Revoke</button>
+                                }
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+<script>
+    const starModerationUrl = '@Url.Action("ModerateNamedStar", "Admin")';
+    const starModerationToken = document.querySelector('#moderationToken input[name="__RequestVerificationToken"]').value;
+
+    async function moderateNamedStar(namedStarId, action, newDisplayName = '', reason = '', returnNamingCredit = false) {
+        const body = new URLSearchParams({
+            __RequestVerificationToken: starModerationToken,
+            namedStarID: String(namedStarId),
+            action,
+            newDisplayName,
+            reason,
+            returnNamingCredit: returnNamingCredit ? 'true' : 'false'
+        });
+        const message = document.getElementById('moderationMessage');
+        try {
+            const response = await fetch(starModerationUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body
+            });
+            const result = await response.json();
+            if (!result.success) throw new Error(result.message || 'The moderation action failed.');
+            window.location.reload();
+        } catch (error) {
+            message.textContent = error instanceof Error ? error.message : 'The moderation action failed.';
+            message.className = 'alert alert-danger';
+        }
+    }
+
+    function editNamedStar(namedStarId, button) {
+        const currentName = button.closest('tr').querySelector('td:nth-child(2) strong').textContent;
+        const newName = window.prompt('Enter the new star name (3–32 characters):', currentName);
+        if (newName === null || newName.trim() === currentName) return;
+        const reason = window.prompt('Reason for editing this name (optional):', '') || '';
+        void moderateNamedStar(namedStarId, 'EditName', newName.trim(), reason);
+    }
+
+    function revokeNamedStar(namedStarId, button) {
+        if (!window.confirm('Revoke this star? This removes it from the starmap.')) return;
+        const reason = window.prompt('Reason for revocation (optional):', '') || '';
+        const returnCredit = button.closest('tr').querySelector('.return-credit').checked;
+        void moderateNamedStar(namedStarId, 'Revoke', '', reason, returnCredit);
+    }
+</script>

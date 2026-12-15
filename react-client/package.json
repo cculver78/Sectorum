@@ -1,0 +1,69 @@
+{
+  "name": "sectorum-react-beta",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "dev": "vite --config vite.config.ts --host 0.0.0.0",
+    "dev:desktop": "vite --mode desktop --config vite.config.ts --host 127.0.0.1",
+    "dev:steam": "vite --mode desktop-steam --config vite.config.ts --host 127.0.0.1",
+    "build": "tsc -b && vite build --config vite.config.ts",
+    "build:desktop": "tsc -b && vite build --mode desktop-production --config vite.config.ts",
+    "build:steam": "tsc -b && vite build --mode desktop-steam --config vite.config.ts",
+    "desktop:dev": "tauri dev",
+    "desktop:build": "tauri build",
+    "desktop:steam:dev": "node scripts/prepare-steam-runtime.mjs --dev && tauri dev --config src-tauri/tauri.steam.conf.json --features steam",
+    "desktop:steam:build": "node scripts/prepare-steam-runtime.mjs --release && tauri build --config src-tauri/tauri.steam.conf.json --features steam",
+    "desktop:steam:stage": "node scripts/prepare-steam-runtime.mjs --release && tauri build --config src-tauri/tauri.steam.conf.json --features steam --no-bundle && node scripts/stage-steam-build.mjs",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest",
+    "preview": "vite preview --config vite.config.ts --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@react-oauth/google": "^0.13.5",
+    "@tauri-apps/api": "2.11.1",
+    "lucide-react": "^1.33.0",
+    "pixi.js": "^8.19.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zustand": "5.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.17.0",
+    "@tauri-apps/cli": "2.11.5",
+    "@tauri-apps/plugin-opener": "2.5.4",
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/react": "16.1.0",
+    "@testing-library/user-event": "14.5.2",
+    "@types/node": "22.10.5",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "eslint": "9.17.0",
+    "eslint-plugin-react-hooks": "5.1.0",
+    "jsdom": "^30.0.1",
+    "typescript": "5.7.2",
+    "typescript-eslint": "8.71.0",
+    "vite": "^6.2.0",
+    "vitest": "^5.0.1"
+  },
+  "overrides": {
+    "@eslint/plugin-kit": "^0.3.4",
+    "esbuild": "^0.25.0",
+    "js-yaml": "^4.3.2",
+    "vite": "^6.2.0",
+    "vitest": "^5.0.1",
+    "brace-expansion": "^1.1.21",
+    "@typescript-eslint/typescript-estree": {
+      "brace-expansion": "^2.1.7"
+    }
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

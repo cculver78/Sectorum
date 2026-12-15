@@ -1,0 +1,22 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Single Sectorum desktop window with approved external browser links only.",
+  "windows": ["main"],
+  "permissions": [
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [
+        { "url": "https://sectorum.net/**" },
+        { "url": "https://www.sectorum.net/**" },
+        { "url": "https://game.sectorum.net/**" },
+        { "url": "https://accounts.google.com/o/oauth2/v2/auth[?]*" },
+        { "url": "https://discord.com/invite/698xYCbpcd" },
+        { "url": "https://ko-fi.com/dhelmet78" },
+        { "url": "https://issuetracker.google.com/issues/547549661" },
+        { "url": "https://checkout.stripe.com/**" },
+        { "url": "https://billing.stripe.com/**" }
+      ]
+    }
+  ]
+}

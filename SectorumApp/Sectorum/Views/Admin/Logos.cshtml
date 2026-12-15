@@ -1,0 +1,152 @@
+@model System.Data.DataTable
+
+@{
+    ViewBag.Title = "Moderate Logos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Pending Logos</h1>
+</div>
+
+@if (Model.Rows.Count == 0)
+{
+    <div class="alert alert-info">No pending logos to moderate.</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-sm align-middle">
+            <thead>
+                <tr>
+                    <th>Logo ID</th>
+                    <th>User</th>
+                    <th>Galaxy / Character</th>
+                    <th>Upload Date</th>
+                    <th>Pending Image</th>
+                    <th>Current Approved</th>
+                    <th>Rejections</th>
+                    <th>Access</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (System.Data.DataRow row in Model.Rows)
+                {
+                    int rejections = row["PriorRejections"] != DBNull.Value ? (int)row["PriorRejections"] : 0;
+                    string approvedKey = row["CurrentApprovedFileKey"] != DBNull.Value ? (string)row["CurrentApprovedFileKey"] : null;
+                    bool hasSub = row["HasActiveSubscription"] != DBNull.Value && (int)row["HasActiveSubscription"] == 1;
+                    string galaxyName = row.Table.Columns.Contains("GalaxyName") && row["GalaxyName"] != DBNull.Value ? (string)row["GalaxyName"] : null;
+                    string playerName = row.Table.Columns.Contains("PlayerName") && row["PlayerName"] != DBNull.Value ? (string)row["PlayerName"] : null;
+                    <tr id="logo-row-@row["LogoID"]">
+                        <td>@row["LogoID"]</td>
+                        <td>@row["LoginID"] <small class="text-muted">(#@row["UserID"])</small></td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(galaxyName))
+                            {
+                                <strong>@galaxyName</strong>
+                                if (!string.IsNullOrEmpty(playerName))
+                                {
+                                    <br /><small class="text-muted">@playerName</small>
+                                }
+                            }
+                            else
+                            {
+                                <span class="text-muted">Legacy Global</span>
+                            }
+                        </td>
+                        <td>@Convert.ToDateTime(row["SubmissionDate"]).ToString("g")</td>
+                        <td>
+                            <img src="/api/logos/admin/@row["FileKey"]" width="64" height="64" class="img-thumbnail" />
+                        </td>
+                        <td>
+                            @if (approvedKey != null)
+                            {
+                                <img src="/api/logos/admin/@approvedKey" width="64" height="64" class="img-thumbnail" />
+                            }
+                            else
+                            {
+                                <span class="text-muted">None</span>
+                            }
+                        </td>
+                        <td>
+                            @if (rejections > 0)
+                            {
+                                <span class="badge bg-warning text-dark">@rejections</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">0</span>
+                            }
+                        </td>
+                        <td>
+                            @if (hasSub)
+                            {
+                                <span class="badge bg-success">Active</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">Inactive</span>
+                            }
+                        </td>
+                        <td>
+                            <div class="btn-group-vertical btn-group-sm">
+                                <button class="btn btn-success" onclick="approveLogo(@row["LogoID"])">Approve</button>
+                                <button class="btn btn-warning" onclick="rejectLogo(@row["LogoID"])">Reject</button>
+                                <button class="btn btn-danger" onclick="disableLogo(@row["LogoID"])">Disable</button>
+                                <button class="btn btn-dark" onclick="immediateDeleteLogo(@row["LogoID"])">Delete Now</button>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+<script>
+    function approveLogo(logoId) {
+        if (!confirm('Approve this logo?')) return;
+        $.post('/Admin/ApproveLogo', { logoId: logoId }, function (res) {
+            if (res.success) {
+                $('#logo-row-' + logoId).remove();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function rejectLogo(logoId) {
+        let reason = prompt('Reason for rejection:');
+        if (reason === null) return;
+        $.post('/Admin/RejectLogo', { logoId: logoId, reason: reason }, function (res) {
+            if (res.success) {
+                $('#logo-row-' + logoId).remove();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function disableLogo(logoId) {
+        if (!confirm('DISABLE this logo? The content hash will be flagged for future upload blocking.')) return;
+        $.post('/Admin/DisableLogo', { logoId: logoId }, function (res) {
+            if (res.success) {
+                $('#logo-row-' + logoId).remove();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function immediateDeleteLogo(logoId) {
+        if (!confirm('IMMEDIATELY DELETE this logo and its files? This cannot be undone.')) return;
+        $.post('/Admin/ImmediateDeleteLogo', { logoId: logoId }, function (res) {
+            if (res.success) {
+                $('#logo-row-' + logoId).remove();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+</script>

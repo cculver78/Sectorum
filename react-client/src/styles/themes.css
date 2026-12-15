@@ -1,0 +1,367 @@
+/* =========================================================================
+   SECTORUM THEMES SPECIFICATION
+   Account-wide cosmetic themes with strict semantic accessibility preservation.
+   Canonical Dark Electric values match tokens.css exactly.
+   ========================================================================= */
+
+/* Default / Dark Electric (Canonical Sectorum Appearance) */
+:root,
+[data-theme="dark_electric"] {
+  --theme-primary: #79e6ff;
+  --theme-accent: #55d9ff;
+
+  --sectorum-bg: #070d14;
+  --sectorum-bg-alt: #050b14;
+  --sectorum-surface: rgba(8, 22, 35, 0.72);
+  --sectorum-surface-solid: #091724;
+  --sectorum-surface-raised: rgba(10, 30, 48, 0.82);
+  --sectorum-surface-soft: rgba(8, 24, 36, 0.48);
+  --sectorum-surface-input: rgba(2, 11, 19, 0.55);
+  --sectorum-surface-subtle: rgba(2, 12, 21, 0.38);
+
+  --sectorum-border: rgba(131, 194, 228, 0.22);
+  --sectorum-border-strong: rgba(121, 230, 255, 0.55);
+  --sectorum-border-subtle: rgba(131, 194, 228, 0.12);
+
+  --sectorum-primary: var(--user-accent-primary, var(--theme-primary, #79e6ff));
+  --sectorum-primary-hover: #b6f4ff;
+  --sectorum-primary-dark: #071722;
+  --sectorum-accent: var(--user-accent-secondary, var(--theme-accent, #55d9ff));
+  --sectorum-button-primary-border: rgba(121, 230, 255, 0.85);
+  --sectorum-button-primary-color: #03131f;
+  --sectorum-button-primary-start: #b3f2ff;
+  --sectorum-button-primary-end: #68d7f2;
+  --sectorum-button-primary-hover-start: #d3f9ff;
+  --sectorum-button-primary-hover-end: #82e4fb;
+  --sectorum-button-primary-shadow: 0 0 18px rgba(121, 230, 255, 0.45);
+  --sectorum-button-primary-shadow-hover: 0 0 24px rgba(121, 230, 255, 0.65);
+  --sectorum-amber: #e5b868;
+  --sectorum-gold: #f0b64f;
+
+  --sectorum-text: #edf6ff;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #9aafc2;
+  --sectorum-text-dim: rgba(154, 175, 194, 0.65);
+
+  --sectorum-success: #73e5ae;
+  --sectorum-success-border: rgba(115, 229, 174, 0.45);
+  --sectorum-success-bg: rgba(115, 229, 174, 0.1);
+
+  --sectorum-warning: #e5b868;
+  --sectorum-warning-border: rgba(229, 184, 104, 0.45);
+  --sectorum-warning-bg: rgba(229, 184, 104, 0.1);
+
+  --sectorum-danger: #ff7380;
+  --sectorum-danger-border: rgba(255, 115, 128, 0.45);
+  --sectorum-danger-bg: rgba(100, 20, 35, 0.35);
+
+  --sectorum-info: #79e6ff;
+  --sectorum-info-border: rgba(121, 230, 255, 0.4);
+  --sectorum-info-bg: rgba(121, 230, 255, 0.08);
+
+  --sectorum-purple: #d084ff;
+  --sectorum-purple-border: rgba(208, 132, 255, 0.45);
+  --sectorum-purple-bg: rgba(208, 132, 255, 0.1);
+
+  --sectorum-shadow-panel: 0 0 0 1px rgba(121, 230, 255, 0.05), 0 20px 65px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(225, 248, 255, 0.05);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.25);
+  --sectorum-glow-primary: 0 0 16px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 24px rgba(121, 230, 255, 0.2);
+  --sectorum-glow-amber: 0 0 12px rgba(229, 184, 104, 0.55);
+  --sectorum-glow-success: 0 0 12px rgba(115, 229, 174, 0.55);
+}
+
+/* Amber Terminal Theme */
+[data-theme="theme_amber_terminal"] {
+  --theme-primary: #ffb834;
+  --theme-accent: #ff9100;
+
+  --sectorum-bg: #0c0a06;
+  --sectorum-bg-alt: #070400;
+  --sectorum-surface: rgba(30, 20, 4, 0.75);
+  --sectorum-surface-solid: #1c1304;
+  --sectorum-surface-raised: rgba(45, 30, 6, 0.85);
+  --sectorum-surface-soft: rgba(28, 19, 4, 0.5);
+  --sectorum-surface-input: rgba(15, 10, 2, 0.6);
+  --sectorum-surface-subtle: rgba(20, 14, 3, 0.4);
+
+  --sectorum-border: rgba(255, 176, 0, 0.28);
+  --sectorum-border-strong: rgba(255, 190, 40, 0.65);
+  --sectorum-border-subtle: rgba(255, 176, 0, 0.14);
+
+  --sectorum-primary: var(--user-accent-primary, var(--theme-primary, #ffb834));
+  --sectorum-primary-hover: #ffd066;
+  --sectorum-primary-dark: #221400;
+  --sectorum-accent: var(--user-accent-secondary, var(--theme-accent, #ff9100));
+
+  --sectorum-text: #fff2cc;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #b89758;
+  --sectorum-text-dim: rgba(184, 151, 88, 0.65);
+
+  --sectorum-shadow-panel: 0 0 0 1px rgba(255, 176, 0, 0.08), 0 20px 65px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 220, 100, 0.05);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --sectorum-glow-primary: 0 0 16px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 24px rgba(255, 176, 0, 0.22);
+}
+
+/* Green Phosphor Theme */
+[data-theme="theme_green_phosphor"] {
+  --theme-primary: #47f58a;
+  --theme-accent: #00ff66;
+
+  --sectorum-bg: #040d07;
+  --sectorum-bg-alt: #020803;
+  --sectorum-surface: rgba(4, 25, 12, 0.74);
+  --sectorum-surface-solid: #072210;
+  --sectorum-surface-raised: rgba(8, 38, 18, 0.84);
+  --sectorum-surface-soft: rgba(6, 24, 12, 0.5);
+  --sectorum-surface-input: rgba(2, 14, 6, 0.6);
+  --sectorum-surface-subtle: rgba(4, 18, 8, 0.4);
+
+  --sectorum-border: rgba(51, 255, 85, 0.24);
+  --sectorum-border-strong: rgba(77, 255, 110, 0.6);
+  --sectorum-border-subtle: rgba(51, 255, 85, 0.12);
+
+  --sectorum-primary: var(--user-accent-primary, var(--theme-primary, #47f58a));
+  --sectorum-primary-hover: #80ff99;
+  --sectorum-primary-dark: #021a08;
+  --sectorum-accent: var(--user-accent-secondary, var(--theme-accent, #00ff66));
+
+  --sectorum-text: #d8ffde;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #6eb37e;
+  --sectorum-text-dim: rgba(110, 179, 126, 0.65);
+
+  --sectorum-shadow-panel: 0 0 0 1px rgba(51, 255, 85, 0.08), 0 20px 65px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(180, 255, 195, 0.05);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --sectorum-glow-primary: 0 0 16px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 24px rgba(51, 255, 85, 0.22);
+}
+
+/* Federation Blue Theme */
+[data-theme="theme_federation_blue"] {
+  --theme-primary: #60a5fa;
+  --theme-accent: #2e75e6;
+
+  --sectorum-bg: #060b16;
+  --sectorum-bg-alt: #030610;
+  --sectorum-surface: rgba(10, 24, 52, 0.74);
+  --sectorum-surface-solid: #0d2042;
+  --sectorum-surface-raised: rgba(15, 36, 75, 0.84);
+  --sectorum-surface-soft: rgba(10, 24, 50, 0.5);
+  --sectorum-surface-input: rgba(3, 11, 26, 0.6);
+  --sectorum-surface-subtle: rgba(6, 16, 36, 0.4);
+
+  --sectorum-border: rgba(70, 140, 255, 0.28);
+  --sectorum-border-strong: rgba(110, 175, 255, 0.65);
+  --sectorum-border-subtle: rgba(70, 140, 255, 0.14);
+
+  --sectorum-primary: var(--user-accent-primary, var(--theme-primary, #60a5fa));
+  --sectorum-primary-hover: #99c2ff;
+  --sectorum-primary-dark: #071530;
+  --sectorum-accent: var(--user-accent-secondary, var(--theme-accent, #2e75e6));
+
+  --sectorum-text: #e6f0ff;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #85a3cc;
+  --sectorum-text-dim: rgba(133, 163, 204, 0.65);
+
+  --sectorum-shadow-panel: 0 0 0 1px rgba(77, 148, 255, 0.08), 0 20px 65px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(180, 215, 255, 0.05);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --sectorum-glow-primary: 0 0 16px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 24px rgba(77, 148, 255, 0.22);
+}
+
+/* Nebula Purple Theme */
+[data-theme="theme_nebula_purple"] {
+  --theme-primary: #c084fc;
+  --theme-accent: #e056fd;
+
+  --sectorum-bg: #0c0617;
+  --sectorum-bg-alt: #07030e;
+  --sectorum-surface: rgba(28, 14, 52, 0.74);
+  --sectorum-surface-solid: #21113c;
+  --sectorum-surface-raised: rgba(42, 22, 78, 0.84);
+  --sectorum-surface-soft: rgba(26, 13, 48, 0.5);
+  --sectorum-surface-input: rgba(12, 5, 24, 0.6);
+  --sectorum-surface-subtle: rgba(18, 9, 34, 0.4);
+
+  --sectorum-border: rgba(186, 104, 255, 0.28);
+  --sectorum-border-strong: rgba(212, 150, 255, 0.65);
+  --sectorum-border-subtle: rgba(186, 104, 255, 0.14);
+
+  --sectorum-primary: var(--user-accent-primary, var(--theme-primary, #c084fc));
+  --sectorum-primary-hover: #d7a3ff;
+  --sectorum-primary-dark: #20083a;
+  --sectorum-accent: var(--user-accent-secondary, var(--theme-accent, #e056fd));
+
+  --sectorum-text: #f5edff;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #b59ec7;
+  --sectorum-text-dim: rgba(181, 158, 199, 0.65);
+
+  --sectorum-shadow-panel: 0 0 0 1px rgba(181, 102, 255, 0.08), 0 20px 65px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(230, 200, 255, 0.05);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --sectorum-glow-primary: 0 0 16px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 24px rgba(181, 102, 255, 0.22);
+}
+
+/* Crimson Pirate Theme
+   Strict Semantic Separation: Theme primary is garnet/rose (#d63353) and accent is brass (#d97706).
+   Danger states override to blazing neon hazard red (#ff1744) with distinct alert borders and backgrounds.
+*/
+[data-theme="theme_crimson_pirate"] {
+  --theme-primary: #d63353;
+  --theme-accent: #d97706;
+
+  --sectorum-bg: #100708;
+  --sectorum-bg-alt: #0a0305;
+  --sectorum-surface: rgba(35, 12, 17, 0.76);
+  --sectorum-surface-solid: #1f0e12;
+  --sectorum-surface-raised: rgba(50, 18, 25, 0.85);
+  --sectorum-surface-soft: rgba(30, 10, 15, 0.5);
+  --sectorum-surface-input: rgba(18, 5, 8, 0.6);
+  --sectorum-surface-subtle: rgba(24, 7, 11, 0.4);
+
+  --sectorum-border: rgba(214, 51, 83, 0.3);
+  --sectorum-border-strong: rgba(240, 90, 118, 0.65);
+  --sectorum-border-subtle: rgba(214, 51, 83, 0.15);
+
+  --sectorum-primary: var(--user-accent-primary, var(--theme-primary, #d63353));
+  --sectorum-primary-hover: #f05a76;
+  --sectorum-primary-dark: #2a050f;
+  --sectorum-accent: var(--user-accent-secondary, var(--theme-accent, #d97706));
+
+  --sectorum-text: #ffebeb;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #bd9196;
+  --sectorum-text-dim: rgba(189, 145, 150, 0.65);
+
+  /* Semantic Danger Isolation: Vivid neon hazard red to contrast against garnet theme chrome */
+  --sectorum-danger: #ff1744;
+  --sectorum-danger-border: #ff5252;
+  --sectorum-danger-bg: rgba(255, 23, 68, 0.28);
+
+  --sectorum-shadow-panel: 0 0 0 1px rgba(214, 51, 83, 0.08), 0 20px 65px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 180, 195, 0.05);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --sectorum-glow-primary: 0 0 16px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 24px rgba(214, 51, 83, 0.22);
+}
+
+/* Retro BBS Theme (CGA/EGA High Contrast ANSI) */
+[data-theme="theme_retro_bbs"] {
+  --theme-primary: #ffff55;
+  --theme-accent: #55ffff;
+
+  --sectorum-bg: #050810;
+  --sectorum-bg-alt: #050505;
+  --sectorum-surface: rgba(12, 16, 24, 0.88);
+  --sectorum-surface-solid: #0d121c;
+  --sectorum-surface-raised: rgba(20, 28, 42, 0.92);
+  --sectorum-surface-soft: rgba(12, 16, 24, 0.65);
+  --sectorum-surface-input: rgba(0, 0, 0, 0.8);
+  --sectorum-surface-subtle: rgba(8, 10, 15, 0.5);
+
+  --sectorum-border: rgba(0, 220, 220, 0.35);
+  --sectorum-border-strong: rgba(85, 255, 255, 0.8);
+  --sectorum-border-subtle: rgba(0, 220, 220, 0.18);
+
+  --sectorum-primary: var(--user-accent-primary, var(--theme-primary, #ffff55));
+  --sectorum-primary-hover: #ffff99;
+  --sectorum-primary-dark: #242400;
+  --sectorum-accent: var(--user-accent-secondary, var(--theme-accent, #55ffff));
+
+  --sectorum-text: #e0e0e0;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #8899aa;
+  --sectorum-text-dim: rgba(136, 153, 170, 0.65);
+
+  --sectorum-shadow-panel: 0 0 0 1px rgba(0, 255, 255, 0.12), 0 20px 65px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(0, 255, 255, 0.1);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.45);
+  --sectorum-glow-primary: 0 0 12px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 20px rgba(0, 229, 229, 0.2);
+}
+
+/* Crimson Pirate danger indicator highlight */
+[data-theme="theme_crimson_pirate"] .sectorum-danger-alert,
+[data-theme="theme_crimson_pirate"] [data-danger="true"],
+[data-theme="theme_crimson_pirate"] .sectorum-btn-danger {
+  border-color: var(--sectorum-danger-border) !important;
+  box-shadow: 0 0 12px rgba(255, 23, 68, 0.4) !important;
+}
+
+/* Alternate themes tint primary buttons while Dark Electric keeps its original gradient. */
+[data-theme^="theme_"] {
+  --sectorum-button-primary-border: var(--sectorum-border-strong);
+  --sectorum-button-primary-color: var(--sectorum-primary-dark);
+  --sectorum-button-primary-start: var(--sectorum-primary-hover);
+  --sectorum-button-primary-end: var(--sectorum-primary);
+  --sectorum-button-primary-hover-start: var(--sectorum-text-bright);
+  --sectorum-button-primary-hover-end: var(--sectorum-primary-hover);
+  --sectorum-button-primary-shadow: 0 0 18px var(--sectorum-primary);
+  --sectorum-button-primary-shadow-hover: 0 0 24px var(--sectorum-primary);
+}
+
+/* Theme preview banner indicator */
+.sectorum-theme-preview-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--sectorum-radius-md);
+  border: 1px solid var(--sectorum-border-strong);
+  background: var(--sectorum-surface-raised);
+  box-shadow: var(--sectorum-shadow-card);
+  margin-bottom: 1.25rem;
+  animation: themeBannerFadeIn 0.2s ease;
+}
+
+@keyframes themeBannerFadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sectorum-theme-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.sectorum-theme-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border-radius: var(--sectorum-radius-md);
+  border: 1px solid var(--sectorum-border);
+  background: var(--sectorum-surface);
+  transition: border-color var(--sectorum-transition-fast), transform var(--sectorum-transition-fast);
+}
+
+.sectorum-theme-card:hover {
+  border-color: var(--sectorum-border-strong);
+  transform: translateY(-2px);
+}
+
+.sectorum-theme-card.active-theme {
+  border-color: var(--sectorum-primary);
+  box-shadow: var(--sectorum-glow-primary-subtle);
+}
+
+.sectorum-theme-swatches {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.sectorum-theme-swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--sectorum-radius-xs);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}

@@ -1,0 +1,6 @@
+# robots.txt for Sectorum
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sectorum.net/sitemap.xml

@@ -1,0 +1,237 @@
+@model System.Data.DataTable
+@{
+    ViewBag.Title = "Subscriptions";
+    string currentFilter = ViewBag.CurrentFilter ?? "ALL";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Subscriptions</h1>
+    <div class="btn-group" role="group" aria-label="Subscription filter">
+        <a href="@Url.Action("Subscriptions", "Admin", new { filter = "ALL" })"
+           class="btn btn-sm @(currentFilter == "ALL" ? "btn-primary" : "btn-outline-primary")">All</a>
+        <a href="@Url.Action("Subscriptions", "Admin", new { filter = "HOSTING" })"
+           class="btn btn-sm @(currentFilter == "HOSTING" ? "btn-primary" : "btn-outline-primary")">Hosting</a>
+        <a href="@Url.Action("Subscriptions", "Admin", new { filter = "SWARM" })"
+           class="btn btn-sm @(currentFilter == "SWARM" ? "btn-primary" : "btn-outline-primary")">SWARM</a>
+        <a href="@Url.Action("Subscriptions", "Admin", new { filter = "BUNDLE" })"
+           class="btn btn-sm @(currentFilter == "BUNDLE" ? "btn-primary" : "btn-outline-primary")">Bundle</a>
+    </div>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-striped table-sm align-middle">
+        <thead>
+            <tr>
+                <th>UserID</th>
+                <th>LoginID</th>
+                <th>Email</th>
+                <th>Entitlement</th>
+                <th>Status</th>
+                <th>Provider Status</th>
+                <th>Subscription End Date</th>
+                <th>Source</th>
+                <th>Stripe Customer</th>
+                <th>Stripe Subscription</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (System.Data.DataRow row in Model.Rows)
+            {
+                var entitlementId = row["UserEntitlementID"] == DBNull.Value ? "" : row["UserEntitlementID"].ToString();
+                var entitlementKey = row["EntitlementKey"] == DBNull.Value ? "" : row["EntitlementKey"].ToString();
+                var source = row["Source"] == DBNull.Value ? "" : row["Source"].ToString();
+                var stripeCustomerID = row["StripeCustomerID"] == DBNull.Value ? "" : row["StripeCustomerID"].ToString();
+                var stripeSubscriptionID = row["StripeSubscriptionID"] == DBNull.Value ? "" : row["StripeSubscriptionID"].ToString();
+                var endDateDisplay = "";
+                var endDateInput = "";
+                DateTime? endDate = null;
+
+                if (row["CurrentPeriodEnd"] != DBNull.Value)
+                {
+                    endDate = Convert.ToDateTime(row["CurrentPeriodEnd"]);
+                    endDateDisplay = endDate.Value.ToString("MM/dd/yyyy");
+                    endDateInput = endDate.Value.ToString("yyyy-MM-dd");
+                }
+
+                var rawStatus = row["Status"] == DBNull.Value ? "inactive" : row["Status"].ToString();
+                var status = Sectorum.Services.PaymentService.GetEffectiveEntitlementStatus(rawStatus, endDate);
+                var rawProviderStatus = row["ProviderStatus"] == DBNull.Value ? "" : row["ProviderStatus"].ToString();
+                var providerStatus = source.Equals("manual", StringComparison.OrdinalIgnoreCase)
+                    ? status
+                    : rawProviderStatus;
+                var planTier = string.IsNullOrEmpty(entitlementKey)
+                    ? "free"
+                    : entitlementKey;
+
+                string displayLabel;
+                string badgeClass;
+                switch (entitlementKey)
+                {
+                    case "private_galaxy_basic":
+                        displayLabel = "Private Galaxy Hosting";
+                        badgeClass = "bg-primary";
+                        break;
+                    case "command_interface":
+                        displayLabel = "S.W.A.R.M. Access";
+                        badgeClass = "bg-success";
+                        break;
+                    default:
+                        displayLabel = string.IsNullOrEmpty(entitlementKey) ? "Free" : entitlementKey;
+                        badgeClass = "bg-secondary";
+                        break;
+                }
+
+                <tr>
+                    <td>@row["UserID"]</td>
+                    <td>@row["LoginID"]</td>
+                    <td>@row["Email"]</td>
+                    <td><span class="badge @badgeClass">@displayLabel</span></td>
+                    <td>@status</td>
+                    <td>@providerStatus</td>
+                    <td>@endDateDisplay</td>
+                    <td>@source</td>
+                    <td class="small text-muted">@(stripeCustomerID.Length > 12 ? stripeCustomerID.Substring(0, 12) + "…" : stripeCustomerID)</td>
+                    <td class="small text-muted">@(stripeSubscriptionID.Length > 12 ? stripeSubscriptionID.Substring(0, 12) + "…" : stripeSubscriptionID)</td>
+                    <td>
+                        <button type="button"
+                                class="btn btn-sm btn-outline-primary btn-edit-subscription"
+                                data-bs-toggle="modal"
+                                data-bs-target="#subscriptionModal"
+                                data-user-id="@row["UserID"]"
+                                data-login-id="@row["LoginID"]"
+                                data-entitlement-id="@entitlementId"
+                                data-plan-tier="@planTier"
+                                data-status="@status"
+                                data-current-period-end="@endDateInput">
+                            Edit
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<div class="modal fade" id="subscriptionModal" tabindex="-1" aria-labelledby="subscriptionModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="subscriptionModalLabel">Edit Subscription</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="subscriptionForm">
+                    <input type="hidden" id="subscriptionUserId" name="userId">
+                    <input type="hidden" id="subscriptionEntitlementId" name="entitlementId">
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">User</label>
+                        <input type="text" class="form-control" id="subscriptionUserDisplay" disabled>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="planTier" class="form-label fw-bold">Entitlement</label>
+                        <select class="form-select" id="planTier" name="planTier">
+                            <option value="free">Free</option>
+                            <option value="private_galaxy_basic">Private Galaxy Hosting</option>
+                            <option value="command_interface">S.W.A.R.M. Access</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="subscriptionStatus" class="form-label fw-bold">Status</label>
+                        <select class="form-select" id="subscriptionStatus" name="status">
+                            <option value="active">Active</option>
+                            <option value="trialing">Trialing</option>
+                            <option value="past_due">Past Due</option>
+                            <option value="canceled">Canceled</option>
+                            <option value="inactive">Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="currentPeriodEnd" class="form-label fw-bold">Subscription End Date</label>
+                        <input type="date" class="form-control" id="currentPeriodEnd" name="currentPeriodEnd">
+                    </div>
+                </form>
+                <div id="subscriptionSaveStatus" class="small fw-bold"></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" id="btnSaveSubscription">Save</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const modal = document.getElementById('subscriptionModal');
+        const saveButton = document.getElementById('btnSaveSubscription');
+        const saveStatus = document.getElementById('subscriptionSaveStatus');
+        const planTier = document.getElementById('planTier');
+        const status = document.getElementById('subscriptionStatus');
+
+        document.querySelectorAll('.btn-edit-subscription').forEach(button => {
+            button.addEventListener('click', function () {
+                document.getElementById('subscriptionUserId').value = button.dataset.userId || '';
+                document.getElementById('subscriptionEntitlementId').value = button.dataset.entitlementId || '';
+                document.getElementById('subscriptionUserDisplay').value = `${button.dataset.loginId || ''} (UserID ${button.dataset.userId || ''})`;
+                planTier.value = button.dataset.planTier || 'free';
+                status.value = button.dataset.status || 'inactive';
+                document.getElementById('currentPeriodEnd').value = button.dataset.currentPeriodEnd || '';
+                saveStatus.textContent = '';
+                saveStatus.className = 'small fw-bold';
+            });
+        });
+
+        planTier.addEventListener('change', function () {
+            if (planTier.value === 'free') {
+                status.value = 'inactive';
+            } else if (status.value === 'inactive') {
+                status.value = 'active';
+            }
+        });
+
+        saveButton.addEventListener('click', async function () {
+            saveButton.disabled = true;
+            saveStatus.textContent = 'Saving...';
+            saveStatus.className = 'small fw-bold text-primary';
+
+            const formData = new FormData(document.getElementById('subscriptionForm'));
+            const data = new URLSearchParams(formData);
+
+            try {
+                const response = await fetch('@Url.Action("SaveSubscriptionSettings", "Admin")', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: data
+                });
+                const result = await response.json();
+
+                if (result.success) {
+                    saveStatus.textContent = 'Saved.';
+                    saveStatus.className = 'small fw-bold text-success';
+                    window.location.reload();
+                } else {
+                    saveStatus.textContent = result.message || 'Save failed.';
+                    saveStatus.className = 'small fw-bold text-danger';
+                }
+            } catch (err) {
+                saveStatus.textContent = 'A network error occurred.';
+                saveStatus.className = 'small fw-bold text-danger';
+                console.error(err);
+            } finally {
+                saveButton.disabled = false;
+            }
+        });
+
+        modal.addEventListener('hidden.bs.modal', function () {
+            document.getElementById('subscriptionForm').reset();
+            saveStatus.textContent = '';
+        });
+    });
+</script>

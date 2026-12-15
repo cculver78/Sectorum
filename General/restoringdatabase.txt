@@ -1,0 +1,21 @@
+To restore a prod database to local:
+
+1. Grab a copy of a backup off prod server.
+2. Open SSMS.
+3. Right click on Sectorum database, then select Tasks | Restore | Database.
+4. For Source, select Device. Then click the ... button.
+5. Backup media type is File. Then click Add. And find your .bak file. Hit OK.
+6. Click Options in the "Select a page" menu. Check "Overwrite the existing database" and "Close existing connections".
+7. Hit OK. Database should be restored.
+8. Select Sectorum database. Open "New Query". Run the following command:
+	sp_change_users_login @Action='update_one', @UserNamePattern='secuser', @LoginName='secuser';
+	
+	
+	
+	
+	
+	
+	
+	
+	
+NOTE FOR STEP 8: (the secuser on the prod database is technically a different user than the local version of the secuser; so the command in step 8 links them)

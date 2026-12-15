@@ -1,0 +1,9 @@
+INSERT INTO TwUser VALUES ('twplayer', 'CHANGE_ME', 0, GETDATE(), GETDATE(), 1)
+INSERT INTO TwUser VALUES ('example_player', 'CHANGE_ME', 1, GETDATE(), GETDATE(), 1)
+INSERT INTO TwUser VALUES ('example_admin', 'CHANGE_ME', 1, GETDATE(), GETDATE(), 1)
+
+--INSERT INTO Galaxy VALUES('Alpha Galaxy', GETDATE(), GETDATE(), 1, 0, 1, 1440, 255, 200, 10000, 4000, 2000, 5, 5, 0)
+
+--INSERT INTO Player VALUES(1, 1, 'Han Solo', GETDATE(), GETDATE(), 1)
+
+GO

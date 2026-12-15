@@ -1,0 +1,501 @@
+Aarax Station
+Abaara Outpost
+Abandoned Anchorage
+Abandoned Outpost
+Abregado-rae Trading Post
+Adumar Hub
+Adumar Landing Bay
+Aether Dock
+Aldebaran Port
+Alderaan Dock
+Alderaan Palace Landing Pad
+Alderaan Port
+Altair Station
+Alzoc Base
+Ando Prime Docks
+Ando Prime Landing Bay
+Andromeda Station
+Anemoi Landing
+anqor Outpost
+Ansion Dock
+Ansion Grassland Landing Site
+Antares Port
+Apollon Station
+Aquarius Dock
+Arcturus Station
+Ares Port
+Aries Landing
+Artemis Dock
+Asteroid Market
+Astrodome Bazaar
+Atlas Landing
+Atollon Docks
+Atollon Landing Pad
+Auriga Dock
+Bakura Hub
+Bakura Spaceport
+Balmorra Dock
+Bardo Spaceport
+Bargain Basement Cluster
+Bargain Bin Cluster
+Bargain Bin Moonlet
+Bargain Bin Nebula
+Bargain Bin Omniverse
+Bargain Bin Solar System
+Barren Bazaar
+Barren Pier
+Belsavis Hub
+Bespin Cloud City Spaceport
+Bespin Landing Pad
+Betelgeuse Port
+Black Hole Trading Post
+Bonadan Starport
+Bootes Landing
+Boreas Station
+Borleias Prime
+Bounty Hunter's Cove
+Boz Pity Station
+Broken Boardwalk
+Canis Major Dock
+Canis Minor Station
+Capricorn Landing
+Carida Imperial Academy
+Carina Port
+Cassiopeia Station
+Cato Neimoidia Dock
+Celestial Marketplace
+Centaurus Port
+Cepheus Dock
+Cestus Hub
+Cetus Dock
+Chandrila Government Landing Pad
+Chandrila Outpost
+Chandrila Prime
+Chaos Port
+Christophsis Port
+Chronos Dock
+Columba Landing
+Corellia Prime
+Corellia Spaceport
+Corellia Starport
+Corona Borealis Station
+Coruscant Central Spaceport
+Coruscant Outpost
+Coruscant Spaceport
+Corvus Port
+Cosmic Emporium
+Crait Docks
+Crater Dock
+Crumbling Market
+Crumbling Wharf
+Cygnus Landing
+Dac Cloud City
+Daggett's Landing Spaceport
+Dagobah Docks
+Dagobah Swamp Landing Site
+Dangerous Docks
+Dantooine Docks
+Dantooine Hub
+Dantooine Landing Pad
+Dathomir Docks
+Dathomir Night Landing Site
+Dathomir Outpost
+Deep Space Trading
+Delphinus Landing
+Demeter Landing
+Derelict Depot
+Devaron Outpost
+Dilapidated Driveway
+Dilapidated Pier
+Dionysus Station
+Discount Dimension
+Discount Galaxy
+Discount Solar System
+Docking Bay 94
+Dorado Station
+Draco Station
+Dumpster Dimension
+Dumpster Planet
+Duro Prime
+Dusty Docks
+Eadu Landing Pad
+Eadu Prime
+Ebaq Cloud City
+Endor Cloud City
+Endor Forest Landing Site
+Endor Landing Bay
+Endor Moon Landing Zone
+Eos Port
+Equuleus Port
+Eriadu City Starport
+Eriadu Mining Station
+Eriadu Outpost
+Eriadu Spaceport
+Eridanus Port
+Eris Dock
+Falleen Base
+Felucia Cloud City
+Felucia Docks
+Felucia Jedi Enclave
+Felucia Jungle Landing Site
+Felucia Sith Temple
+Feroz Docks
+First Order Fleet Base
+Flea Market Cluster
+Flea Market Dimension
+Flea Market Galaxy
+Flea Market Moon
+Flea Market Multiverse
+Flea Market Nebula
+Florrum Spaceport
+Fondor Outpost
+Fondor Shipyard
+Forgotten Outpost
+Fornax Dock
+Frayed Jetty
+Gaia Landing
+Galactic Exchange
+Gamorr Port
+Gamorr Spaceport
+Garbage Omniverse
+Garbage Planetoid
+Garel Freeport
+Gemini Dock
+Genosis Station
+Gentes Starport
+Geonosis
+Geonosis Landing Zone
+Geonosis Outpost
+Glee Anselm Cloud City
+Glee Anselm Docking Bay
+Grus Landing
+Gyndine Base
+Hades Station
+Haggard Dock
+Haggard Highway
+Hapes Dock
+Haruun Kal Station
+Hathor Outpost
+Helios Port
+Hera Station
+Hercules Landing
+Hermes Port
+Hestia Dock
+Hidden Docks
+Hidden Port
+Honoghr Base
+Hoth Echo Base
+Hoth Ice Station
+Hoth Outpost
+Hoth Spaceport
+Hydra Station
+Hyperion Landing
+Hyperspace Junction
+Hypori Droid Factory
+Hypori Spaceport
+Iapetus Station
+Iego Base
+Iego Cloud City
+Ilum Landing Pad
+Ilum Station
+Imperial Fleet Base
+Interstellar Plaza
+Iridonia Dock
+Iridonia Starport
+Iris Port
+Ithor Base
+Ithorian Hub
+Jabiim Mud Landing Site
+Jabiim Station
+Jakku Dock
+Jakku Port
+Jakku Scrapyard
+Jalara Station
+Janus Dock
+Jedha Station
+Jedha Trading Post
+Jedi Temple Docks
+Jelucan Hub
+Junkyard Dimension
+Junkyard Junction
+Junkyard Moonlet
+Kalee Prime
+Kaliida Shoals Medical Center
+Kamino Cloning Facility
+Kamino Dock
+Kamino Docks
+Kashyyyk Hub
+Kashyyyk Landing Zone
+Kashyyyk Outpost
+Kashyyyk Spaceport
+Kessel Dock
+Kessel Docks
+Kessel Spice Mine
+Klatooine Prime
+Korriban Sith Academy
+Kronos Landing
+Kuat Outpost
+Lacerta Station
+Lah'mu Hub
+Lannik Outpost
+Lantillies Starport
+Legendary Port
+Leo Minor Port
+Leo Port
+Lepus Dock
+Leto Station
+Lianna Cloud City
+Libra Dock
+Lorrd City Spaceport
+Lost World Port
+Lothal Hub
+Lothal Landing Bay
+Lothal Port
+Lothal Spaceport
+Lunar Landing Market
+Lupus Landing
+Lynx Station
+Lyra Landing
+Malachor Outpost
+Malachor V Sith Temple
+Malastare Prime
+Mandalore Palace Landing Pad
+Mandalore Port
+Mandalore Prime
+Mensa Port
+Metis Port
+Mimban Mining Facility
+Mnemosyne Dock
+Mon Cala Prime
+Mon Calamari Docks
+Mon Calamari Starship Yard
+Monoceros Dock
+Morpheus Landing
+Musca Landing
+Mustafar Cloud City
+Mustafar Docks
+Muunilinst Spaceport
+Mygeeto Ice Station
+Mygeeto Landing Pad
+Mygeeto Port
+Mysterious Docks
+Mysterious Outpost
+N'zoth Cargo Port
+Naboo Docks
+Naboo Orbital Station
+Naboo Outpost
+Naboo Royal Spaceport
+Naboo Trade Port
+Nal Hutta Outpost
+Nal Hutta Spaceport
+Name
+Nar Kreeta Outpost
+Nar Kreeta Starport
+Nar Shaddaa Docks
+Nar Shaddaa Spaceport
+Nebula Outpost
+Neimoidia Spaceport
+Nemesis Station
+New Republic Port
+Nike Port
+Norma Station
+Notus Dock
+Nova Station
+Nubia Base
+Nyx Landing
+Oba Diah Base
+Obsolete Orbital Station
+Oceanus Station
+Octans Port
+Oizys Port
+Onderon Cloud City
+Onderon Jungle Landing Site
+Ophiuchus Dock
+Ord Ibanna Docks
+Ord Mantell Outpost
+Ord Mantell Spaceport
+Ord Mantell Station
+Ord Radama Cloud City
+Orion Station
+Oroboro Space Station
+Ossus Cloud City
+Ouranos Dock
+Outpost in the Unknown Regions
+Outpost of Legends
+Palpatine's Throneworld
+Pammant Spaceport
+Pan Landing
+Pantora Ice Port
+Pavo Landing
+Pawn Shop Cosmos
+Pawn Shop Planet
+Pawn Shop Universe
+Pegasus Port
+Persephone Station
+Perseus Dock
+Phoebe Port
+Phoenix Landing
+Pictor Station
+Pillio Oceanic Landing Site
+Pirate's Cove
+Pisces Station
+Planetary Bazaar
+Plutus Dock
+Polis Massa Medical Station
+Polis Massa Spaceport
+Pontus Landing
+Poseidon Station
+Praesitlyn Station
+Praxeus Docks
+Prometheus Port
+Pyxis Port
+Pzob Dock
+Qat Chrystac Hub
+Qiilura Dock
+Qiilura Landing Zone
+Quell Base
+Quellor Spaceport
+Quesh Base
+Quesh Imperial Port
+Raxus Prime Junkyard
+Raxus Station
+Rebel Alliance Outpost
+Remote Port
+Resistance Outpost
+Reticulum Station
+Rhea Dock
+Rhen Var Ice Station
+Rhen Var Spaceport
+Rishi Outpost
+Rodia Hub
+Rusted Ruins
+Rusted Runway
+Ruusan Prime
+Ryloth Space Station
+Ryloth Station
+Ryloth Trade Hub
+Sagitta Port
+Sagittarius Port
+Saleucami Port
+Saleucami Prime
+Saleucami Separatist Base
+Saleucami Spaceport
+Salvage Bay
+Salvage Station
+Scarif Dock
+Scarif Spaceport
+Scorpio Dock
+Scorpius Dock
+Scrapheap Asteroid
+Scrapheap Cosmos
+Scrapyard Bay
+Scrapyard Nebula
+Scrapyard Station
+Sculptor Landing
+Scutum Station
+Secondhand Galaxy
+Secondhand Sol
+Secondhand Universe
+Secret Docks
+Selene Landing
+Serenno Base
+Serpens Port
+Sextans Dock
+Shadowport
+Shattered Shelter
+Sluis Van Outpost
+Smuggler's Moon
+Solar Market
+Splintered Pier
+Splintered Shoreline
+Starbase Bazaar
+Starlight Bazaar
+Styx Station
+Sullust Dock
+Sullust Industrial Port
+Sullust Landing Bay
+Sullust Spaceport
+Sunken Shack
+Sunken Wharf
+Taris City Spaceport
+Taris Station
+Taris Undercity Landing Pad
+Tatooine Docks
+Tatooine Hub
+Tatooine Spaceport
+Tatooine Trade Hub
+Tattered Dock
+Tattered Trailer
+Taurus Landing
+Telos Outpost
+Teth Hub
+Tethys Port
+Theed Spaceport
+Thrift Store Multiverse
+Thrift Store Planetoid
+Thrifty Star
+Thrifty Star Galaxy
+Thrifty Star System
+Trader's World
+Trandosha Hunting Lodge
+Trashcan Moon
+Trashcan Multiverse
+Tucana Landing
+Uba Prime
+Umbara Dock
+Umbara Outpost
+Umbara Shadow Landing Site
+Umbara Shadow Port
+Umgul Cloud City
+Unexplored Port
+Ursa Major Station
+Ursa Minor Station
+Utapau Docks
+Utapau Landing Platform
+Utapau Prime
+Vela Port
+Vergesso Spaceport
+Virgo Port
+Vjun Outpost
+Vjun Sith Fortress
+Volans Dock
+Vulpecula Landing
+Vulpter Hub
+Vulpter Industrial Port
+Vulpter Proxima Docks
+Wayland Cloud City
+Wayland Imperial Research Station
+Weathered Walkway
+Weytta Cloud City
+Wobani Prime
+Woostri Base
+Wrecked Ship Graveyard
+Wrecked Waystation
+Wroona Starport
+Xagobah Spaceport
+Xagobah Swamp Landing Zone
+Xendor Spaceport
+Xyquine Outpost
+Yag'Dhul Base
+Yaga Minor Imperial Base
+Yard Sale Asteroid
+Yard Sale Cosmos
+Yard Sale Omniverse
+Yavin 4 Docks
+Yavin 4 Spaceport
+Yavin Cloud City
+Yavin IV Rebel Base
+Ylesia Base
+Ylesia Spice Mine
+Ylesia Station
+Zann Consortium Outpost
+Zeltros Dock
+Zeltros Pleasure Port
+Zenith Station
+Zephyr Port
+Zhar Station
+Ziost Docks
+Ziost Station
+Zoltron Outpost
+Zonama Sekot Starport
+Zonama Spaceport

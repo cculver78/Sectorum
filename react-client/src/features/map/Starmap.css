@@ -1,0 +1,476 @@
+.starmap-container {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: clamp(430px, 58vh, 700px);
+  flex: 1 1 auto;
+  background-color: var(--color-space-deep);
+  overflow: hidden;
+}
+
+.starmap-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  color: var(--color-cyan-bright);
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  letter-spacing: 0.1em;
+}
+
+.starmap-overlay-loading,
+.starmap-overlay-error {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.starmap-overlay-loading {
+  background: rgba(10, 20, 30, 0.8);
+  border: 1px solid var(--color-cyan-bright);
+  color: var(--color-cyan-bright);
+}
+
+.starmap-overlay-error {
+  background: rgba(30, 10, 10, 0.8);
+  border: 1px solid var(--color-danger);
+  color: var(--color-danger);
+}
+
+.starmap-controls {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: none;
+  pointer-events: none; /* Let clicks pass through empty space */
+}
+
+.starmap-title {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  z-index: 5;
+  transform: translateX(-50%);
+  max-width: calc(100% - 430px);
+  overflow: hidden;
+  color: rgba(233, 249, 255, 0.94);
+  font-family: var(--font-primary);
+  font-size: clamp(1rem, 2.4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.1;
+  text-align: center;
+  text-overflow: ellipsis;
+  text-shadow: 0 0 18px rgba(70, 209, 255, 0.42);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.starmap-naming-mode-banner {
+  position: absolute;
+  top: 3.75rem;
+  left: 50%;
+  z-index: 6;
+  max-width: calc(100% - 2rem);
+  transform: translateX(-50%);
+  padding: 0.55rem 0.8rem;
+  border: 1px solid rgba(255, 216, 106, 0.75);
+  border-radius: 4px;
+  color: #ffe8a8;
+  background: rgba(9, 18, 30, 0.92);
+  font-family: var(--font-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-align: center;
+  pointer-events: none;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+  width: 230px;
+  padding: 0.65rem;
+  background: rgba(4, 12, 18, 0.86);
+  border: 1px solid var(--sectorum-border, rgba(131, 194, 228, 0.38));
+  border-radius: var(--sectorum-radius-sm, 4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  pointer-events: auto;
+}
+
+.starmap-utility-rail {
+  position: absolute;
+  right: 0;
+  bottom: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  pointer-events: auto;
+}
+
+.sectorum-icon-btn.starmap-zoom-control {
+  width: 42px;
+  min-width: 42px;
+  min-height: 42px;
+  border: 1px solid rgba(141, 217, 232, 0.9) !important;
+  border-radius: 4px;
+  color: #f0fcff;
+  background: #0c283b !important;
+  font-family: var(--font-primary);
+  font-size: 1.2rem;
+  font-weight: 700;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
+}
+
+.sectorum-icon-btn.starmap-zoom-control:hover {
+  border-color: var(--color-cyan-bright) !important;
+  color: #ffffff;
+  background: rgba(13, 53, 76, 0.94) !important;
+}
+
+.starmap-legend-button {
+  border: 1px solid rgba(141, 217, 232, 0.9) !important;
+  color: #f0fcff !important;
+  background: #0c283b !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+  opacity: 1 !important;
+}
+
+.starmap-legend-button:hover:not(:disabled) {
+  color: #ffffff !important;
+  background: #16445f !important;
+}
+
+.starmap-control-button {
+  width: 100%;
+}
+
+.starmap-sector-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0.15rem 0;
+}
+
+.starmap-sector-entry label {
+  color: var(--sectorum-text-muted, rgba(255, 255, 255, 0.65));
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.starmap-sector-entry-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0.4rem;
+}
+
+.starmap-sector-entry-row .sectorum-input {
+  min-width: 0;
+  flex: 1;
+  width: 100%;
+  min-height: 30px;
+  padding: 4px 8px;
+}
+
+.starmap-sector-entry-row .sectorum-input::placeholder {
+  font-size: 0.8rem;
+}
+
+.starmap-sector-entry-row .sectorum-btn {
+  flex: 0 0 auto;
+  min-width: 48px;
+}
+
+.starmap-sector-entry-error {
+  color: var(--sectorum-danger, #ff8b96);
+  font-size: 0.68rem;
+  line-height: 1.3;
+}
+
+.starmap-controls .starmap-icon-control {
+  width: 100%;
+  min-height: 32px;
+  padding: 5px 8px;
+  gap: 0.5rem;
+  border: 1px solid var(--sectorum-border, rgba(131, 194, 228, 0.38)) !important;
+  border-radius: var(--sectorum-radius-sm, 4px);
+  color: var(--sectorum-text-muted, rgba(255, 255, 255, 0.65));
+  background: rgba(12, 34, 52, 0.58) !important;
+  font-family: var(--sectorum-font-mono, monospace);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.starmap-controls .starmap-icon-control:hover:not(:disabled) {
+  border-color: var(--sectorum-border-strong, rgba(131, 194, 228, 0.7)) !important;
+  color: var(--sectorum-text-bright, #e8f7ff);
+  background: rgba(18, 52, 76, 0.8) !important;
+}
+
+.control-help {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.sector-inspector {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  width: 320px;
+  background: rgba(4, 12, 18, 0.96);
+  border: 1px solid var(--sectorum-border, rgba(131, 194, 228, 0.38));
+  border-radius: 4px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+}
+
+.inspector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: rgba(4, 12, 18, 0.98);
+  border-bottom: 1px solid var(--sectorum-border, rgba(131, 194, 228, 0.38));
+}
+
+.inspector-header h3 {
+  margin: 0;
+  color: var(--color-text-bright);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+}
+
+.icon-button {
+  background: transparent;
+  border: none;
+  color: var(--color-text-muted);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+.icon-button:hover {
+  color: var(--color-danger);
+}
+
+.inspector-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.data-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+}
+
+.label {
+  color: var(--color-text-muted);
+}
+.value {
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.starmap-port-value {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  text-align: right;
+}
+
+.starmap-port-label {
+  white-space: nowrap;
+}
+
+.starmap-port-action-code {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.15rem 0.35rem;
+  border: 1px solid var(--color-cyan-bright);
+  border-radius: 2px;
+  color: var(--color-cyan-bright);
+  font-family: var(--font-primary);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+
+.starmap-port-action-label {
+  color: var(--color-text-muted);
+  font-size: 0.55rem;
+}
+
+.starmap-travel-action {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.starmap-travel-action .sectorum-btn {
+  width: 100%;
+}
+
+.starmap-travel-hint {
+  color: var(--color-cyan-bright);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.inspector-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.inspector-section h4 {
+  margin: 0 0 0.5rem 0;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.objective-section p {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.875rem;
+}
+
+.note-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.note-type-toggles {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.toggle-btn {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--color-text-muted);
+  padding: 0.25rem;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+.active-good { background: rgba(0, 255, 0, 0.2); border-color: #0f0; color: #0f0; }
+.active-warning { background: rgba(255, 255, 0, 0.2); border-color: #ff0; color: #ff0; }
+.active-bad { background: rgba(255, 0, 0, 0.2); border-color: #f00; color: #f00; }
+
+.note-editor textarea {
+  width: 100%;
+  height: 80px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.5rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.note-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.note-display {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.note-display-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.note-badge {
+  padding: 0.125rem 0.375rem;
+  border-radius: 2px;
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.note-badge.good { background: #1a4a1a; color: #4af; border: 1px solid #4af; }
+.note-badge.warning { background: #4a4a1a; color: #ff4; border: 1px solid #ff4; }
+.note-badge.bad { background: #4a1a1a; color: #f44; border: 1px solid #f44; }
+
+.note-text {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-text-primary);
+  white-space: pre-wrap;
+}
+
+@media (max-width: 700px) {
+  .starmap-container {
+    min-height: clamp(430px, 70vh, 640px);
+  }
+
+  .starmap-controls {
+    top: 0.5rem;
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 0.5rem;
+  }
+
+  .control-group {
+    width: min(196px, calc(100vw - 1rem));
+  }
+
+  .starmap-title {
+    top: 0.65rem;
+    max-width: calc(100% - 260px);
+    font-size: 0.9rem;
+  }
+
+  .sector-inspector {
+    top: 0.5rem;
+    right: 0.5rem;
+    width: min(320px, calc(100% - 1rem));
+  }
+}

@@ -1,0 +1,80 @@
+:root {
+  /* Colors */
+  --sectorum-bg: #070d14;
+  --sectorum-bg-alt: #050b14;
+  --sectorum-surface: rgba(8, 22, 35, 0.72);
+  --sectorum-surface-solid: #091724;
+  --sectorum-surface-raised: rgba(10, 30, 48, 0.82);
+  --sectorum-surface-soft: rgba(8, 24, 36, 0.48);
+  --sectorum-surface-input: rgba(2, 11, 19, 0.55);
+  --sectorum-surface-subtle: rgba(2, 12, 21, 0.38);
+
+  --sectorum-border: rgba(131, 194, 228, 0.22);
+  --sectorum-border-strong: rgba(121, 230, 255, 0.55);
+  --sectorum-border-subtle: rgba(131, 194, 228, 0.12);
+
+  --sectorum-primary: #79e6ff;
+  --sectorum-primary-hover: #b6f4ff;
+  --sectorum-primary-dark: #071722;
+  --sectorum-accent: #55d9ff;
+  --sectorum-amber: #e5b868;
+  --sectorum-gold: #f0b64f;
+
+  --sectorum-text: #edf6ff;
+  --sectorum-text-bright: #ffffff;
+  --sectorum-text-muted: #9aafc2;
+  --sectorum-text-dim: rgba(154, 175, 194, 0.65);
+
+  --sectorum-success: #73e5ae;
+  --sectorum-success-border: rgba(115, 229, 174, 0.45);
+  --sectorum-success-bg: rgba(115, 229, 174, 0.1);
+
+  --sectorum-warning: #e5b868;
+  --sectorum-warning-border: rgba(229, 184, 104, 0.45);
+  --sectorum-warning-bg: rgba(229, 184, 104, 0.1);
+
+  --sectorum-danger: #ff7380;
+  --sectorum-danger-border: rgba(255, 115, 128, 0.45);
+  --sectorum-danger-bg: rgba(100, 20, 35, 0.35);
+
+  --sectorum-info: #79e6ff;
+  --sectorum-info-border: rgba(121, 230, 255, 0.4);
+  --sectorum-info-bg: rgba(121, 230, 255, 0.08);
+
+  --sectorum-purple: #d084ff;
+  --sectorum-purple-border: rgba(208, 132, 255, 0.45);
+  --sectorum-purple-bg: rgba(208, 132, 255, 0.1);
+
+  /* Typography */
+  --sectorum-font-display: 'Rajdhani', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sectorum-font-mono: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sectorum-font-body: 'Rajdhani', ui-sans-serif, system-ui, sans-serif;
+
+  /* Border radius */
+  --sectorum-radius-xs: 3px;
+  --sectorum-radius-sm: 5px;
+  --sectorum-radius-md: 7px;
+  --sectorum-radius-lg: 12px;
+  --sectorum-radius-full: 9999px;
+
+  /* Shadows & Glows */
+  --sectorum-shadow-panel: 0 0 0 1px rgba(121, 230, 255, 0.05), 0 20px 65px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(225, 248, 255, 0.05);
+  --sectorum-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.25);
+  --sectorum-glow-primary: 0 0 16px var(--sectorum-primary);
+  --sectorum-glow-primary-subtle: 0 0 24px rgba(121, 230, 255, 0.2);
+  --sectorum-glow-amber: 0 0 12px rgba(229, 184, 104, 0.55);
+  --sectorum-glow-success: 0 0 12px rgba(115, 229, 174, 0.55);
+
+  /* Spacing */
+  --sectorum-space-1: 4px;
+  --sectorum-space-2: 8px;
+  --sectorum-space-3: 12px;
+  --sectorum-space-4: 16px;
+  --sectorum-space-5: 20px;
+  --sectorum-space-6: 24px;
+  --sectorum-space-8: 32px;
+
+  /* Transitions */
+  --sectorum-transition-fast: 160ms ease;
+  --sectorum-transition-normal: 240ms ease;
+}

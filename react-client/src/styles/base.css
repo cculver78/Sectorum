@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  background: var(--sectorum-bg);
+  color: var(--sectorum-text);
+  font-family: var(--sectorum-font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+h1, h2, h3, h4, p, dl, dd, dt, ul, ol {
+  margin-top: 0;
+}
+
+a {
+  color: var(--sectorum-primary);
+  text-decoration: none;
+  transition: color var(--sectorum-transition-fast);
+}
+
+a:hover {
+  color: var(--sectorum-primary-hover);
+}
+
+:focus-visible {
+  outline: 2px solid var(--sectorum-primary);
+  outline-offset: 2px;
+}
+
+/* Animations */
+@keyframes sectorum-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sectorum-pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(115, 229, 174, 0.45);
+  }
+  50% {
+    opacity: 0.65;
+    box-shadow: 0 0 0 6px rgba(115, 229, 174, 0);
+  }
+}
+
+@keyframes sectorum-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

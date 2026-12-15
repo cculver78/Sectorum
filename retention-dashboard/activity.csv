@@ -1,0 +1,160 @@
+﻿player_id,timestamp,galaxy,event_type,player_name,message,evidence_mode,event_id
+254,2026-09-24T05:44:27.487Z,Nebulonova,public_news,Cooter Powderhorn,Cooter Powderhorn has joined the Nebulonova galaxy!,log_association,109694
+254,2026-09-24T05:44:27.857Z,Nebulonova,public_news,Cooter Powderhorn,"Cooter Powderhorn floats in, surrounded by a faint stardust glow.",log_association,109695
+254,2026-09-24T06:09:12.217Z,Nebulonova,public_news,Cooter Powderhorn,"Cooter Powderhorn attacks Training Drone! Cooter Powderhorn survives. Training Drone is destroyed. ",log_association,109700
+254,2026-09-24T06:21:42.220Z,Nebulonova,public_news,Cooter Powderhorn,EAGLE 5 attempts to raid KRELL SHIP and fails!,log_association,109701
+255,2026-09-24T10:08:04.193Z,Nebulonova,public_news,Tree,Tree has joined the Nebulonova galaxy!,log_association,109735
+255,2026-09-24T10:08:04.547Z,Nebulonova,public_news,Tree,"Tree drifts in, riding the solar winds like a legend.",log_association,109736
+255,2026-09-24T11:26:16.800Z,Nebulonova,public_news,Tree,"Tree attacks Training Drone! Tree survives. Training Drone is destroyed. ",log_association,109744
+256,2026-09-24T13:19:35.750Z,Nebulonova,public_news,Gogoshar,Gogoshar has joined the Nebulonova galaxy!,log_association,109760
+256,2026-09-24T13:19:36.130Z,Nebulonova,public_news,Gogoshar,"Gogoshar teleports into the system, smelling faintly of ozone.",log_association,109761
+255,2026-09-25T01:14:32.780Z,Nebulonova,public_news,Tree,Tree boots up their warp drive and makes a grand entrance.,log_association,109836
+255,2026-09-25T02:23:37.293Z,Nebulonova,public_news,Tree,"Tree arrives, cloaked in interstellar mystery.",log_association,109843
+255,2026-09-25T02:28:03.690Z,Nebulonova,public_news,Tree,Tree boots up their warp drive and makes a grand entrance.,log_association,109844
+255,2026-09-25T04:20:37.740Z,Nebulonova,public_news,Tree,"Tree loses $3,000 at Korva's Vault!",log_association,109878
+255,2026-09-25T04:21:16.700Z,Nebulonova,public_news,Tree,Tree loses $100 at Korva's Vault!,log_association,109879
+255,2026-09-25T04:21:45.983Z,Nebulonova,public_news,Tree,Tree loses $100 at Korva's Vault!,log_association,109880
+255,2026-09-25T04:22:10.780Z,Nebulonova,public_news,Tree,Tree loses $100 at Korva's Vault!,log_association,109881
+255,2026-09-25T04:22:25.220Z,Nebulonova,public_news,Tree,Tree loses $100 at Korva's Vault!,log_association,109882
+255,2026-09-25T04:22:34.043Z,Nebulonova,public_news,Tree,Tree loses $100 at Korva's Vault!,log_association,109883
+255,2026-09-25T04:23:19.563Z,Nebulonova,public_news,Tree,Tree loses $100 at Korva's Vault!,log_association,109884
+255,2026-09-25T04:23:35.980Z,Nebulonova,public_news,Tree,Tree loses $100 at Korva's Vault!,log_association,109885
+255,2026-09-25T04:55:54.433Z,Nebulonova,public_news,Tree,"Tree teleports into the system, smelling faintly of ozone.",log_association,109889
+255,2026-09-25T07:38:38.770Z,Young Frankenstar,public_news,Abe Black,Abe Black has joined the Young Frankenstar galaxy!,log_association,109908
+255,2026-09-25T07:38:39.120Z,Young Frankenstar,public_news,Abe Black,"Abe Black makes a textbook sublight entry, turning heads.",log_association,109909
+255,2026-09-25T07:55:57.980Z,Young Frankenstar,public_news,Abe Black,"Abe Black attacks Training Drone! Abe Black survives. Training Drone is destroyed. ",log_association,109911
+254,2026-09-25T08:20:55.360Z,Young Frankenstar,public_news,Supervisor,Supervisor has joined the Young Frankenstar galaxy!,log_association,109918
+254,2026-09-25T08:20:55.710Z,Young Frankenstar,public_news,Supervisor,"Supervisor emerges from hyperspace, ready for action.",log_association,109919
+254,2026-09-25T08:47:51.917Z,Young Frankenstar,public_news,Supervisor,"Supervisor cruises in, starship engines humming a tune of adventure.",log_association,109923
+255,2026-09-25T08:48:20.497Z,Young Frankenstar,public_news,Abe Black,"Abe Black rises from the stellar dust, ready to conquer.",log_association,109924
+258,2026-09-25T16:53:54.110Z,Young Frankenstar,public_news,Kolder,Kolder has joined the Young Frankenstar galaxy!,log_association,109975
+258,2026-09-25T16:53:54.373Z,Young Frankenstar,public_news,Kolder,Kolder drops out of warp speed with a loud sonic boom!,log_association,109976
+259,2026-09-25T17:56:41.723Z,Nebulonova,public_news,Rebel Sodville,Rebel Sodville has joined the Nebulonova galaxy!,log_association,109983
+259,2026-09-25T17:56:42.023Z,Nebulonova,public_news,Rebel Sodville,Rebel Sodville has entered the galaxy.,log_association,109984
+259,2026-09-25T18:11:26.283Z,Nebulonova,public_news,Rebel Sodville,"Rebel Sodville attacks Training Drone! Rebel Sodville survives. Training Drone is destroyed. ",log_association,109989
+255,2026-09-26T17:35:20.917Z,Young Frankenstar,public_news,Abe Black,Abe Black drops out of warp speed with a loud sonic boom!,log_association,110146
+252,2026-09-27T01:46:32.977Z,Nebulonova,public_news,Bigshow,"Bigshow slips through a rift in space-time, right on schedule.",log_association,110198
+262,2026-09-27T01:47:51.420Z,Nebulonova,public_news,Count Show,Count Show has joined the Nebulonova galaxy!,log_association,110199
+262,2026-09-27T01:47:51.697Z,Nebulonova,public_news,Count Show,"Count Show teleports into the system, smelling faintly of ozone.",log_association,110200
+262,2026-09-27T02:07:50.840Z,Nebulonova,public_news,Count Show,"Count Show attacks Training Drone! Count Show survives. Training Drone is destroyed. ",log_association,110205
+262,2026-09-27T02:31:25.670Z,Nebulonova,public_news,Count Show,Count Show loses $100 at Drift Racer!,log_association,110206
+263,2026-09-27T10:21:23.153Z,Nebulonova,public_news,Raistlin,Raistlin has joined the Nebulonova galaxy!,log_association,110261
+263,2026-09-27T10:21:23.550Z,Nebulonova,public_news,Raistlin,Raistlin descends like a comet from the outer rim.,log_association,110262
+264,2026-09-27T13:17:45.490Z,Nebulonova,public_news,Merkanas,Merkanas has joined the Nebulonova galaxy!,log_association,110281
+264,2026-09-27T13:17:45.563Z,Nebulonova,public_news,Merkanas,"Merkanas streaks across the cosmic void, leaving a neon trail.",log_association,110282
+254,2026-09-27T19:54:35.403Z,Young Frankenstar,public_news,Supervisor,"Supervisor arrives, cloaked in interstellar mystery.",log_association,110325
+254,2026-09-27T21:36:17.647Z,Nebulonova,public_news,Cooter Powderhorn,"Cooter Powderhorn slips through a rift in space-time, right on schedule.",log_association,110336
+254,2026-09-27T21:41:25.937Z,Young Frankenstar,public_news,Supervisor,"Supervisor teleports into the system, smelling faintly of ozone.",log_association,110340
+254,2026-09-27T21:42:15.630Z,Young Frankenstar,public_news,Supervisor,"Supervisor attacks Training Drone! Supervisor survives. Training Drone is destroyed. ",log_association,110341
+254,2026-09-27T22:09:28.733Z,Nebulonova,public_news,Cooter Powderhorn,Cooter Powderhorn glides in on a wave of pure dark energy.,log_association,110349
+255,2026-09-27T22:12:06.707Z,Young Frankenstar,public_news,Abe Black,Abe Black descends like a comet from the outer rim.,log_association,110350
+254,2026-09-27T22:17:31.397Z,Young Frankenstar,public_news,Supervisor,"Supervisor floats in, surrounded by a faint stardust glow.",log_association,110351
+255,2026-09-27T22:21:59.450Z,Young Frankenstar,public_news,Abe Black,"Abe Black streaks across the cosmic void, leaving a neon trail.",log_association,110352
+265,2026-09-28T03:38:37.720Z,Nebulonova,public_news,aotrk,aotrk has joined the Nebulonova galaxy!,log_association,110392
+265,2026-09-28T03:38:38.603Z,Nebulonova,public_news,aotrk,"aotrk teleports into the system, smelling faintly of ozone.",log_association,110393
+254,2026-09-28T07:00:33.630Z,Young Frankenstar,public_news,Supervisor,Supervisor descends like a comet from the outer rim.,log_association,110430
+255,2026-09-28T07:08:38.880Z,Young Frankenstar,public_news,Abe Black,"Abe Black arrives, cloaked in interstellar mystery.",log_association,110434
+266,2026-09-28T07:16:28.300Z,Young Frankenstar,public_news,Husky,Husky has joined the Young Frankenstar galaxy!,log_association,110435
+266,2026-09-28T07:16:28.677Z,Young Frankenstar,public_news,Husky,Husky descends like a comet from the outer rim.,log_association,110436
+266,2026-09-28T07:27:00.697Z,Young Frankenstar,public_news,Husky,"Husky attacks Training Drone! Husky survives. Training Drone is destroyed. ",log_association,110438
+266,2026-09-28T09:18:18.030Z,Young Frankenstar,public_news,Husky,Husky forms Riparian corporation.,log_association,110451
+266,2026-09-28T09:49:38.883Z,Young Frankenstar,public_news,Husky,"Husky sold an artifact at ARCHON'S VAULT for 50,000 credits.",log_association,110455
+267,2026-09-28T09:51:24.357Z,Young Frankenstar,public_news,Cypher_Spectre,Cypher_Spectre has joined the Young Frankenstar galaxy!,log_association,110456
+267,2026-09-28T09:51:24.710Z,Young Frankenstar,public_news,Cypher_Spectre,"Cypher_Spectre floats in, surrounded by a faint stardust glow.",log_association,110457
+266,2026-09-28T10:15:16.350Z,Young Frankenstar,public_news,Husky,Husky claims ownership of a planet!,log_association,110461
+266,2026-09-28T10:17:06.577Z,Young Frankenstar,public_news,Husky,"Husky fires a Bloom Missile, creating a new Class M Planet!",log_association,110462
+266,2026-09-28T10:27:43.250Z,Young Frankenstar,public_news,Husky,Husky claims ownership of a planet!,log_association,110463
+268,2026-09-28T12:52:14.380Z,Nebulonova,public_news,Standard start,Standard start has joined the Nebulonova galaxy!,log_association,110479
+268,2026-09-28T12:52:14.760Z,Nebulonova,public_news,Standard start,Standard start glides in on a wave of pure dark energy.,log_association,110480
+254,2026-09-28T18:32:09.560Z,Young Frankenstar,public_news,Supervisor,"Supervisor appears, altering the cosmic balance.",log_association,110514
+254,2026-09-28T18:32:20.523Z,Young Frankenstar,public_news,Supervisor,Supervisor joins Riparian.,log_association,110515
+255,2026-09-28T18:39:43.970Z,Young Frankenstar,public_news,Abe Black,"Abe Black drifts in, riding the solar winds like a legend.",log_association,110519
+255,2026-09-28T18:44:02.230Z,Young Frankenstar,public_news,Abe Black,Abe Black joins Riparian.,log_association,110520
+269,2026-09-28T18:50:07.263Z,Nebulonova,public_news,lektrik,lektrik has joined the Nebulonova galaxy!,log_association,110521
+269,2026-09-28T18:50:07.497Z,Nebulonova,public_news,lektrik,"lektrik has arrived, and the stars themselves seem to whisper.",log_association,110522
+269,2026-09-28T18:59:40.680Z,Young Frankenstar,public_news,lektrik,lektrik has joined the Young Frankenstar galaxy!,log_association,110523
+269,2026-09-28T18:59:40.743Z,Young Frankenstar,public_news,lektrik,"lektrik arrives, cloaked in interstellar mystery.",log_association,110524
+270,2026-09-28T19:12:29.367Z,Nebulonova,public_news,SlumGod,SlumGod has joined the Nebulonova galaxy!,log_association,110529
+270,2026-09-28T19:12:29.790Z,Nebulonova,public_news,SlumGod,"SlumGod streaks across the cosmic void, leaving a neon trail.",log_association,110530
+255,2026-09-28T19:16:54.827Z,Young Frankenstar,public_news,Abe Black,"Abe Black fires a Bloom Missile, creating a new Class K Planet!",log_association,110531
+255,2026-09-28T19:17:20.460Z,Young Frankenstar,public_news,Abe Black,Abe Black claims ownership of a planet!,log_association,110532
+255,2026-09-28T19:38:09.910Z,Young Frankenstar,public_news,Abe Black,Abe Black claims ownership of a planet!,log_association,110539
+266,2026-09-28T19:45:46.670Z,Young Frankenstar,public_news,Husky,"Husky rises from the stellar dust, ready to conquer.",log_association,110542
+266,2026-09-28T20:37:30.207Z,Young Frankenstar,public_news,Husky,Husky builds a Citadel!,log_association,110549
+271,2026-09-28T21:22:38.787Z,Nebulonova,public_news,F8,F8 has joined the Nebulonova galaxy!,log_association,110553
+271,2026-09-28T21:22:39Z,Nebulonova,public_news,F8,"F8 drifts in, riding the solar winds like a legend.",log_association,110554
+272,2026-09-28T21:29:38.437Z,Nebulonova,public_news,Erecose,Erecose has joined the Nebulonova galaxy!,log_association,110555
+272,2026-09-28T21:29:38.820Z,Nebulonova,public_news,Erecose,"Erecose arrives, cloaked in interstellar mystery.",log_association,110556
+262,2026-09-29T01:04:23.743Z,Nebulonova,public_news,Count Show,"Count Show arrives, cloaked in interstellar mystery.",log_association,110580
+271,2026-09-29T01:20:54.440Z,Nebulonova,public_news,F8,"F8 rises from the stellar dust, ready to conquer.",log_association,110584
+271,2026-09-29T01:52:54.220Z,Nebulonova,public_news,F8,F8 deploys fighters!,log_association,110589
+271,2026-09-29T01:53:23.320Z,Nebulonova,public_news,F8,"F8 attacks Training Drone! F8 survives. Training Drone is destroyed. ",log_association,110590
+266,2026-09-29T05:14:55.950Z,Young Frankenstar,public_news,Husky,"Husky makes a textbook sublight entry, turning heads.",log_association,110624
+262,2026-09-29T12:28:11.870Z,Nebulonova,public_news,Count Show,"Count Show appears, altering the cosmic balance.",log_association,110667
+262,2026-09-29T12:39:06.800Z,Nebulonova,public_news,Count Show,"Count Show streaks across the cosmic void, leaving a neon trail.",log_association,110671
+262,2026-09-29T13:03:14.027Z,Nebulonova,public_news,Count Show,Count Show boots up their warp drive and makes a grand entrance.,log_association,110672
+271,2026-09-29T14:07:40.607Z,Nebulonova,public_news,F8,"F8 drifts in, riding the solar winds like a legend.",log_association,110682
+273,2026-09-29T16:26:42.353Z,Young Frankenstar,public_news,Draco,Draco has joined the Young Frankenstar galaxy!,log_association,110695
+273,2026-09-29T16:26:42.670Z,Young Frankenstar,public_news,Draco,"Draco appears, altering the cosmic balance.",log_association,110696
+274,2026-09-29T16:50:58.420Z,Young Frankenstar,public_news,Armen The Great,Armen The Great has joined the Young Frankenstar galaxy!,log_association,110700
+274,2026-09-29T16:50:58.663Z,Young Frankenstar,public_news,Armen The Great,"Armen The Great cruises in, starship engines humming a tune of adventure.",log_association,110701
+275,2026-09-29T18:08:44.490Z,Nebulonova,public_news,Foggy,Foggy has joined the Nebulonova galaxy!,log_association,110708
+275,2026-09-29T18:08:44.620Z,Nebulonova,public_news,Foggy,"Foggy warps into the fray, engines blazing.",log_association,110709
+266,2026-09-29T18:47:29.600Z,Young Frankenstar,public_news,Husky,"Husky materializes from the quantum realm, looking confused.",log_association,110717
+266,2026-09-29T18:53:17.847Z,Young Frankenstar,public_news,Husky,Husky fell into a black hole!,log_association,110718
+266,2026-09-29T21:02:35.937Z,Young Frankenstar,public_news,Husky,Husky builds a Citadel!,log_association,110737
+262,2026-09-29T23:22:23.327Z,Nebulonova,public_news,Count Show,"Count Show cruises in, starship engines humming a tune of adventure.",log_association,110753
+277,2026-09-30T01:02:03.877Z,Young Frankenstar,public_news,raysse,raysse has joined the Young Frankenstar galaxy!,log_association,110760
+277,2026-09-30T01:02:04.173Z,Young Frankenstar,public_news,raysse,raysse boots up their warp drive and makes a grand entrance.,log_association,110761
+278,2026-09-30T07:34:25.917Z,Young Frankenstar,public_news,Battista,Battista has joined the Young Frankenstar galaxy!,log_association,110798
+278,2026-09-30T07:34:26.100Z,Young Frankenstar,public_news,Battista,"Battista rises from the stellar dust, ready to conquer.",log_association,110799
+262,2026-09-30T09:27:04.670Z,Nebulonova,public_news,Count Show,"Count Show arrives, cloaked in interstellar mystery.",log_association,110812
+266,2026-09-30T20:30:51.650Z,The Holy Grailaxy,public_news,Husky,Husky has joined the The Holy Grailaxy galaxy!,log_association,110895
+266,2026-09-30T20:30:51.990Z,The Holy Grailaxy,public_news,Husky,"Husky teleports into the system, smelling faintly of ozone.",log_association,110896
+266,2026-09-30T20:50:35.310Z,The Holy Grailaxy,public_news,Husky,"Husky attacks Training Drone! Husky survives. Training Drone is destroyed. ",log_association,110904
+266,2026-09-30T22:16:25.410Z,The Holy Grailaxy,public_news,Husky,Husky claims ownership of a planet!,log_association,110926
+266,2026-09-30T23:32:16.877Z,The Holy Grailaxy,public_news,Husky,Husky claims ownership of a planet!,log_association,110942
+279,2026-10-01T01:54:52.440Z,The Holy Grailaxy,public_news,Xora,Xora has joined the The Holy Grailaxy galaxy!,log_association,110963
+279,2026-10-01T01:54:52.923Z,The Holy Grailaxy,public_news,Xora,Xora arrives... in style.,log_association,110964
+110,2026-10-01T02:04:43.187Z,Young Frankenstar,public_news,CyberKnight,"CyberKnight rises from the stellar dust, ready to conquer.",log_association,110965
+110,2026-10-01T02:14:55.587Z,Young Frankenstar,public_news,CyberKnight,"CyberKnight teleports into the system, smelling faintly of ozone.",log_association,110970
+110,2026-10-01T02:15:06.053Z,Young Frankenstar,public_news,CyberKnight,USS SEEKER attempts to raid THE DIMENSIONAL DRIFTER and fails!,log_association,110971
+266,2026-10-01T08:06:19.663Z,The Holy Grailaxy,public_news,Husky,Husky forms Cascade corporation.,log_association,111018
+254,2026-10-01T08:16:30.350Z,The Holy Grailaxy,public_news,Hood,Hood has joined the The Holy Grailaxy galaxy!,log_association,111023
+254,2026-10-01T08:16:30.710Z,The Holy Grailaxy,public_news,Hood,"Hood rises from the stellar dust, ready to conquer.",log_association,111024
+282,2026-10-01T10:10:13.657Z,Big LeQuasar,public_news,Kasum,Kasum has joined the Big LeQuasar galaxy!,log_association,111041
+282,2026-10-01T10:10:13.980Z,Big LeQuasar,public_news,Kasum,"Kasum materializes from the quantum realm, looking confused.",log_association,111042
+283,2026-10-01T10:52:03.107Z,Young Frankenstar,public_news,fyodor,fyodor has joined the Young Frankenstar galaxy!,log_association,111047
+283,2026-10-01T10:52:03.767Z,Young Frankenstar,public_news,fyodor,"fyodor makes a textbook sublight entry, turning heads.",log_association,111048
+254,2026-10-01T19:51:43.807Z,The Holy Grailaxy,public_news,Hood,"Hood drifts in, riding the solar winds like a legend.",log_association,111120
+255,2026-10-01T22:22:19.380Z,The Holy Grailaxy,public_news,Cooter Powderhorn,Cooter Powderhorn has joined the The Holy Grailaxy galaxy!,log_association,111141
+255,2026-10-01T22:22:19.690Z,The Holy Grailaxy,public_news,Cooter Powderhorn,"Cooter Powderhorn arrives, cloaked in interstellar mystery.",log_association,111142
+255,2026-10-01T22:29:59.610Z,The Holy Grailaxy,public_news,Cooter Powderhorn,"Cooter Powderhorn attacks Training Drone! Cooter Powderhorn survives. Training Drone is destroyed. ",log_association,111144
+254,2026-10-01T22:49:07.697Z,The Holy Grailaxy,public_news,Hood,Hood glides in on a wave of pure dark energy.,log_association,111152
+254,2026-10-01T23:55:42.043Z,The Holy Grailaxy,public_news,Hood,Hood glides in on a wave of pure dark energy.,log_association,111161
+254,2026-10-02T04:30:56.917Z,The Holy Grailaxy,public_news,Hood,"Hood floats in, surrounded by a faint stardust glow.",log_association,111205
+254,2026-10-02T04:32:26.933Z,The Holy Grailaxy,public_news,Hood,"Hood floats in, surrounded by a faint stardust glow.",log_association,111206
+254,2026-10-02T04:33:41.673Z,The Holy Grailaxy,public_news,Hood,"Hood arrives, cloaked in interstellar mystery.",log_association,111207
+254,2026-10-02T04:38:03.233Z,The Holy Grailaxy,public_news,Hood,"Hood cruises in, starship engines humming a tune of adventure.",log_association,111208
+254,2026-10-02T04:38:57.110Z,The Holy Grailaxy,public_news,Hood,"Hood makes a textbook sublight entry, turning heads.",log_association,111209
+254,2026-10-02T04:39:27.153Z,The Holy Grailaxy,public_news,Hood,Hood boots up their warp drive and makes a grand entrance.,log_association,111210
+254,2026-10-02T04:42:54.110Z,The Holy Grailaxy,public_news,Hood,"Hood floats in, surrounded by a faint stardust glow.",log_association,111211
+254,2026-10-02T04:54:29.190Z,The Holy Grailaxy,public_news,Hood,"Hood slips through a rift in space-time, right on schedule.",log_association,111212
+284,2026-10-02T15:50:01.910Z,Big LeQuasar,public_news,Predefine,Predefine has joined the Big LeQuasar galaxy!,log_association,111301
+284,2026-10-02T15:50:02.183Z,Big LeQuasar,public_news,Predefine,Predefine has entered the galaxy.,log_association,111302
+285,2026-10-02T20:01:07.627Z,Big LeQuasar,public_news,Magepunk,Magepunk has joined the Big LeQuasar galaxy!,log_association,111336
+285,2026-10-02T20:01:08.470Z,Big LeQuasar,public_news,Magepunk,Magepunk boots up their warp drive and makes a grand entrance.,log_association,111337
+286,2026-10-03T02:06:27.953Z,Big LeQuasar,public_news,ElJeffe,ElJeffe has joined the Big LeQuasar galaxy!,log_association,111386
+286,2026-10-03T02:06:28.140Z,Big LeQuasar,public_news,ElJeffe,ElJeffe glides in on a wave of pure dark energy.,log_association,111387
+287,2026-10-03T05:50:34.970Z,Big LeQuasar,public_news,Buzzzz32,Buzzzz32 has joined the Big LeQuasar galaxy!,log_association,111420
+287,2026-10-03T05:50:35.350Z,Big LeQuasar,public_news,Buzzzz32,"Buzzzz32 arrives, cloaked in interstellar mystery.",log_association,111421
+288,2026-10-03T05:52:16.783Z,Nebulonova,public_news,Gremister,Gremister has joined the Nebulonova galaxy!,log_association,111422
+288,2026-10-03T05:52:17.290Z,Nebulonova,public_news,Gremister,Gremister glides in on a wave of pure dark energy.,log_association,111423
+288,2026-10-03T06:07:46.330Z,Nebulonova,public_news,Gremister,"Gremister attacks Training Drone! Gremister survives. Training Drone is destroyed. ",log_association,111429
+287,2026-10-03T06:23:41.813Z,Big LeQuasar,public_news,Buzzzz32,"Buzzzz32 teleports into the system, smelling faintly of ozone.",log_association,111430
+289,2026-10-03T08:27:01.533Z,Nebulonova,public_news,DTS1970,DTS1970 has joined the Nebulonova galaxy!,log_association,111447
+289,2026-10-03T08:27:01.767Z,Nebulonova,public_news,DTS1970,"DTS1970 floats in, surrounded by a faint stardust glow.",log_association,111448
+271,2026-10-03T12:29:16.330Z,Nebulonova,public_news,F8,BS Sunder changes its name to Cool Joe,log_association,111481
+271,2026-10-03T12:56:06.213Z,Nebulonova,public_news,F8,F8 cloaks and disappears!,log_association,111486
+290,2026-10-03T14:32:01.170Z,Big LeQuasar,public_news,Zero,Zero has joined the Big LeQuasar galaxy!,log_association,111501
+290,2026-10-03T14:32:01.533Z,Big LeQuasar,public_news,Zero,"Zero arrives, cloaked in interstellar mystery.",log_association,111502

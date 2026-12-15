@@ -1,0 +1,123 @@
+@{
+    ViewBag.Title = "Dashboard";
+    var stats = ViewBag.Stats as Dictionary<string, object> ?? new Dictionary<string, object>();
+    
+    Func<string, object> getStat = (key) => stats.ContainsKey(key) ? stats[key] : 0;
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Dashboard</h1>
+</div>
+
+<!-- Top Row: Key Counts -->
+<div class="row mb-4">
+    <div class="col-md-2">
+        <div class="card text-center border-primary">
+            <div class="card-body">
+                <h2 class="card-title text-primary mb-0">@getStat("TotalUsers")</h2>
+                <small class="text-muted">Total Users</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card text-center border-success">
+            <div class="card-body">
+                <h2 class="card-title text-success mb-0">@getStat("TotalPlayers")</h2>
+                <small class="text-muted">Total Players</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card text-center border-warning">
+            <div class="card-body">
+                <h2 class="card-title text-warning mb-0">@getStat("TotalShips")</h2>
+                <small class="text-muted">Total Ships</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card text-center border-info">
+            <div class="card-body">
+                <h2 class="card-title text-info mb-0">@getStat("TotalPlanets")</h2>
+                <small class="text-muted">Total Planets</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card text-center border-secondary">
+            <div class="card-body">
+                <h2 class="card-title text-secondary mb-0">@getStat("TotalSectors")</h2>
+                <small class="text-muted">Total Sectors</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2">
+        <div class="card text-center border-dark">
+            <div class="card-body">
+                <h2 class="card-title text-dark mb-0">@getStat("RecentLogins")</h2>
+                <small class="text-muted">Logins (24h)</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Second Row: Detailed Stats -->
+<div class="row">
+    <div class="col-md-4">
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                <i class="bi bi-people me-2"></i>User Stats
+            </div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Active Users</span>
+                    <strong>@getStat("ActiveUsers")</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Recent Logins (24h)</span>
+                    <strong>@getStat("RecentLogins")</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card mb-3">
+            <div class="card-header bg-success text-white">
+                <i class="bi bi-controller me-2"></i>Player Stats
+            </div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Active & Alive</span>
+                    <strong class="text-success">@getStat("ActiveAlivePlayers")</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Commissioned</span>
+                    <strong>@getStat("CommissionedPlayers")</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Dead</span>
+                    <strong class="text-danger">@getStat("DeadPlayers")</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card mb-3">
+            <div class="card-header bg-info text-white">
+                <i class="bi bi-globe me-2"></i>Planet Stats
+            </div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Total Planets</span>
+                    <strong>@getStat("TotalPlanets")</strong>
+                </li>
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>Player-Owned</span>
+                    <strong class="text-info">@getStat("PlayerOwnedPlanets")</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,312 @@
+@{
+    ViewBag.Title = "Ban Player";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2"><i class="bi bi-slash-circle me-2"></i>Ban Player</h1>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-danger text-white">
+                <i class="bi bi-exclamation-triangle me-2"></i>Ban User or Player
+            </div>
+            <div class="card-body">
+                <!-- Step 1: User Lookup -->
+                <div class="mb-4">
+                    <label for="userId" class="form-label fw-bold">Step 1: Enter User ID</label>
+                    <div class="input-group">
+                        <input type="number" class="form-control" id="userId" placeholder="User ID">
+                        <button class="btn btn-primary" type="button" id="lookupBtn">
+                            <i class="bi bi-search me-1"></i>Lookup
+                        </button>
+                    </div>
+                    <small class="text-muted">Find the UserID from the Users page</small>
+                </div>
+
+                <!-- User Info Display (hidden until lookup) -->
+                <div id="userInfoSection" style="display: none;">
+                    <div class="alert alert-info">
+                        <strong>User:</strong> <span id="userLoginId"></span>
+                        <span id="userEmail" class="ms-3 text-muted"></span>
+                        <span id="userActiveStatus" class="badge ms-2"></span>
+                    </div>
+
+                    <!-- Player List -->
+                    <div id="playerListSection" class="mb-4">
+                        <label class="form-label fw-bold">Players for this User:</label>
+                        <table class="table table-sm table-bordered" id="playerTable">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Player Name</th>
+                                    <th>Galaxy</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="playerTableBody">
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Step 2: Target Type Selection -->
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">Step 2: Select Target</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="targetType" id="targetTypeAccount" value="account">
+                            <label class="form-check-label fw-bold" for="targetTypeAccount">
+                                Entire Account (All Galaxies)
+                            </label>
+                        </div>
+                        <div class="form-check mt-2">
+                            <input class="form-check-input" type="radio" name="targetType" id="targetTypeGalaxy" value="galaxy">
+                            <label class="form-check-label fw-bold" for="targetTypeGalaxy">
+                                Specific Galaxy Only
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Galaxy Selection (shown when galaxy target selected) -->
+                    <div id="galaxySelectSection" style="display: none;" class="mb-4">
+                        <label for="galaxyId" class="form-label fw-bold">Step 3: Select Galaxy</label>
+                        <select class="form-select" id="galaxyId">
+                            <option value="">-- Select Galaxy --</option>
+                        </select>
+                    </div>
+
+                    <!-- Step 4: Action Selection (Ban/Unban) -->
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">Step 4: Select Action</label>
+                        <div class="d-flex gap-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="actionType" id="actionBan" value="ban">
+                                <label class="form-check-label text-danger fw-bold" for="actionBan">
+                                    <i class="bi bi-slash-circle me-1"></i>BAN
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="actionType" id="actionUnban" value="unban">
+                                <label class="form-check-label text-success fw-bold" for="actionUnban">
+                                    <i class="bi bi-check-circle me-1"></i>UNBAN / RESTORE
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Execute Button -->
+                    <div class="d-grid gap-2">
+                        <button class="btn btn-secondary btn-lg" id="executeBtn" disabled>
+                            Select Options to Proceed
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Result Display -->
+                <div id="resultSection" style="display: none;" class="mt-3">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Help Section -->
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-secondary text-white">
+                <i class="bi bi-info-circle me-2"></i>Actions Explained
+            </div>
+            <div class="card-body">
+                <h5 class="text-danger"><i class="bi bi-slash-circle me-2"></i>BAN Actions</h5>
+                <ul>
+                    <li><strong>Account Ban:</strong> Sets <code>Active = false</code>. Marks all players as <code>Dead</code> and <code>Inactive</code>. Prevents login.</li>
+                    <li><strong>Galaxy Ban:</strong> Marks player as <code>Dead</code> and <code>Inactive</code> in selected galaxy. Ship remains but inaccessible.</li>
+                </ul>
+
+                <hr>
+
+                <h5 class="text-success"><i class="bi bi-check-circle me-2"></i>UNBAN Actions</h5>
+                <ul>
+                    <li><strong>Account Restore:</strong> Sets <code>Active = true</code>. Marks all players as <code>Active</code>. Allows login.</li>
+                    <li><strong>Galaxy Restore:</strong> Marks player as <code>Active</code> (and <code>Alive</code>) in selected galaxy. Restores access.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const userId = document.getElementById('userId');
+        const lookupBtn = document.getElementById('lookupBtn');
+        const userInfoSection = document.getElementById('userInfoSection');
+        const galaxySelectSection = document.getElementById('galaxySelectSection');
+        const galaxyId = document.getElementById('galaxyId');
+        const executeBtn = document.getElementById('executeBtn');
+        const resultSection = document.getElementById('resultSection');
+
+        let currentUserId = null;
+
+        // Lookup user
+        lookupBtn.addEventListener('click', async function() {
+            const id = userId.value.trim();
+            if (!id) {
+                alert('Please enter a User ID');
+                return;
+            }
+
+            lookupBtn.disabled = true;
+            lookupBtn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Looking up...';
+
+            try {
+                const response = await fetch('@Url.Action("GetUserInfo", "Admin")?userId=' + id);
+                const data = await response.json();
+
+                if (data.error) {
+                    alert('Error: ' + data.error);
+                    return;
+                }
+
+                currentUserId = id;
+
+                // Display user info
+                document.getElementById('userLoginId').textContent = data.user.loginID;
+                document.getElementById('userEmail').textContent = data.user.email || '(no email)';
+                
+                const activeStatus = document.getElementById('userActiveStatus');
+                if (data.user.active) {
+                    activeStatus.textContent = 'Active';
+                    activeStatus.className = 'badge bg-success ms-2';
+                } else {
+                    activeStatus.textContent = 'BANNED';
+                    activeStatus.className = 'badge bg-danger ms-2';
+                }
+
+                // Display players
+                const tbody = document.getElementById('playerTableBody');
+                tbody.innerHTML = '';
+                
+                if (data.players.length === 0) {
+                    tbody.innerHTML = '<tr><td colspan="3" class="text-muted text-center">No players found</td></tr>';
+                } else {
+                    data.players.forEach(p => {
+                        const statusBadge = p.dead 
+                            ? '<span class="badge bg-danger">Dead</span>' 
+                            : (p.active ? '<span class="badge bg-success">Active</span>' : '<span class="badge bg-secondary">Inactive</span>');
+                        tbody.innerHTML += `<tr>
+                            <td>${p.playerName}</td>
+                            <td>${p.galaxyName} (ID: ${p.galaxyID})</td>
+                            <td>${statusBadge}</td>
+                        </tr>`;
+                    });
+                }
+
+                // Load galaxies for dropdown
+                const galaxiesResponse = await fetch('@Url.Action("GetGalaxies", "Admin")');
+                const galaxies = await galaxiesResponse.json();
+                
+                galaxyId.innerHTML = '<option value="">-- Select Galaxy --</option>';
+                galaxies.forEach(g => {
+                    galaxyId.innerHTML += `<option value="${g.galaxyID}">${g.galaxyName}</option>`;
+                });
+
+                userInfoSection.style.display = 'block';
+            } catch (err) {
+                alert('Error looking up user: ' + err.message);
+            } finally {
+                lookupBtn.disabled = false;
+                lookupBtn.innerHTML = '<i class="bi bi-search me-1"></i>Lookup';
+            }
+        });
+
+        // UI Logic for enabling/disabling button and sections
+        function updateUIState() {
+            const targetType = document.querySelector('input[name="targetType"]:checked')?.value;
+            const actionType = document.querySelector('input[name="actionType"]:checked')?.value;
+            const selectedGalaxyId = galaxyId.value;
+
+            // Show/Hide Galaxy Select
+            galaxySelectSection.style.display = targetType === 'galaxy' ? 'block' : 'none';
+
+            // Button State
+            let isValid = false;
+            if (targetType === 'account' && actionType) {
+                isValid = true;
+            } else if (targetType === 'galaxy' && actionType && selectedGalaxyId) {
+                isValid = true;
+            }
+
+            executeBtn.disabled = !isValid;
+
+            // Button Text & Color
+            if (actionType === 'ban') {
+                executeBtn.className = 'btn btn-danger btn-lg';
+                executeBtn.innerHTML = '<i class="bi bi-slash-circle me-2"></i>Execute BAN';
+            } else if (actionType === 'unban') {
+                executeBtn.className = 'btn btn-success btn-lg';
+                executeBtn.innerHTML = '<i class="bi bi-check-circle me-2"></i>Execute UNBAN';
+            } else {
+                executeBtn.className = 'btn btn-secondary btn-lg';
+                executeBtn.innerHTML = 'Select Options to Proceed';
+            }
+        }
+
+        document.querySelectorAll('input[name="targetType"]').forEach(r => r.addEventListener('change', updateUIState));
+        document.querySelectorAll('input[name="actionType"]').forEach(r => r.addEventListener('change', updateUIState));
+        galaxyId.addEventListener('change', updateUIState);
+
+
+        // Execute Action
+        executeBtn.addEventListener('click', async function() {
+            const targetType = document.querySelector('input[name="targetType"]:checked')?.value;
+            const actionType = document.querySelector('input[name="actionType"]:checked')?.value;
+            const selectedGalaxyId = galaxyId.value;
+
+            let confirmMsg = "";
+            if (actionType === 'ban') {
+                confirmMsg = targetType === 'account' 
+                    ? 'Are you sure you want to BAN THIS ENTIRE ACCOUNT? The user will not be able to log in!'
+                    : 'Are you sure you want to ban this player from the selected galaxy?';
+            } else {
+                 confirmMsg = targetType === 'account' 
+                    ? 'Are you sure you want to UNBAN/RESTORE THIS ACCOUNT?'
+                    : 'Are you sure you want to restore this player in the selected galaxy?';
+            }
+
+            if (!confirm(confirmMsg)) return;
+
+            executeBtn.disabled = true;
+            executeBtn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Processing...';
+
+            try {
+                const formData = new FormData();
+                formData.append('userId', currentUserId);
+                formData.append('targetType', targetType);
+                formData.append('action', actionType);
+                if (selectedGalaxyId) {
+                    formData.append('galaxyId', selectedGalaxyId);
+                }
+
+                const response = await fetch('@Url.Action("ExecuteBan", "Admin")', {
+                    method: 'POST',
+                    body: new URLSearchParams(formData)
+                });
+                const data = await response.json();
+
+                if (data.success) {
+                    resultSection.innerHTML = `<div class="alert alert-success"><i class="bi bi-check-circle me-2"></i>${data.message}</div>`;
+                    // Refresh user info
+                    lookupBtn.click();
+                } else {
+                    resultSection.innerHTML = `<div class="alert alert-danger"><i class="bi bi-x-circle me-2"></i>Error: ${data.error}</div>`;
+                }
+                resultSection.style.display = 'block';
+            } catch (err) {
+                resultSection.innerHTML = `<div class="alert alert-danger"><i class="bi bi-x-circle me-2"></i>Error: ${err.message}</div>`;
+                resultSection.style.display = 'block';
+            } finally {
+                // Keep button disabled until another change? Or re-evaluate UI state?
+                // Re-evaluate to restore button text
+                updateUIState();
+            }
+        });
+    });
+</script>

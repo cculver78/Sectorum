@@ -1,0 +1,109 @@
+.tour-shield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  pointer-events: auto; /* blocks clicks outside the tutorial */
+}
+
+.tour-shield-dark {
+  background-color: rgba(0, 5, 10, 0.7);
+  transition: opacity 0.3s ease-in-out;
+}
+
+.tour-spotlight {
+  position: fixed;
+  z-index: 10000;
+  box-shadow: 0 0 0 9999px rgba(0, 5, 10, 0.7);
+  border-radius: 4px;
+  pointer-events: none; /* lets clicks fall through if we wanted them to */
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid var(--color-primary, #00f0ff);
+  background: transparent;
+}
+
+/* Fallback for missing target */
+.tour-spotlight-hidden {
+  display: none;
+}
+
+.tour-callout {
+  position: fixed;
+  z-index: 10001;
+  width: 320px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tour-callout-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 8px;
+}
+
+.tour-callout-title {
+  color: var(--color-primary);
+  font-family: var(--font-header);
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  margin: 0;
+}
+
+.tour-callout-body {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.tour-callout-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Specific arrows depending on position */
+.tour-arrow {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+
+.tour-callout[data-position="bottom"] .tour-arrow {
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 0 10px 10px 10px;
+  border-color: transparent transparent var(--color-border) transparent;
+}
+
+.tour-callout[data-position="top"] .tour-arrow {
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 10px 10px 0 10px;
+  border-color: var(--color-border) transparent transparent transparent;
+}
+
+.tour-callout[data-position="left"] .tour-arrow {
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 10px 0 10px 10px;
+  border-color: transparent transparent transparent var(--color-border);
+}
+
+.tour-callout[data-position="right"] .tour-arrow {
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 10px 10px 10px 0;
+  border-color: transparent var(--color-border) transparent transparent;
+}

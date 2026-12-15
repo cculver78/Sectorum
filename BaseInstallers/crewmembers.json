@@ -1,0 +1,2412 @@
+{
+  "crewMedicalOfficer": [
+    {
+      "Name": "Abyssalhelm",
+      "Description": "A deep-sea cartographer renowned for mapping the uncharted trenches of Mariana.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Coralgrasp",
+      "Description": "A guardian of ancient undersea artifacts, keeping them safe from plunderers.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Coax Datax",
+      "Description": "A communications wizard, known for encrypting and safely transmitting sensitive data.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "DALLe WaLLe",
+      "Description": "A robotic visionary, who played a key role in the development of empathetic AI.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Patch Match",
+      "Description": "Developed a real-time patching solution for operating systems, ensuring security.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Basaltfang",
+      "Description": "A volcanologist known for his research on basalt formations and lava flows.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Forcekrag",
+      "Description": "The architect of the strongest fortress on his home planet, impenetrable to any known force.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Gigantor",
+      "Description": "A colossus who led the construction of the Great Space Bridge.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Bolt Bushy",
+      "Description": "An inventor known for his lightning-fast reflexes, making him an expert in precision machinery.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Crank Curl",
+      "Description": "Known for his innovative hair-curling machine that revolutionized the fashion industry.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Engine Entwine",
+      "Description": "An engineer who devised a method to intertwine engine parts for maximum efficiency.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Piston Pelt",
+      "Description": "A renowned racer known for his custom-built piston-powered vehicles.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Ratchet Ringlet",
+      "Description": "An artist who creates intricate jewelry inspired by the mechanical movements of watches.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Sprocket Sprout",
+      "Description": "A botanist who developed a way to integrate mechanical elements into plant growth.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Valve Vagabond",
+      "Description": "A wanderer who travels between worlds, fixing complex machinery in exchange for stories.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Glimmergrasp Son of Shineclutch",
+      "Description": "An innovator in the field of light manipulation, creating stunning visual effects.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Quartzbrain Son of Crystalwit",
+      "Description": "A neuroscientist renowned for his studies on crystalline brain enhancements.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Sheengaze Son of Glossview",
+      "Description": "A philosopher known for his theories on the perception of beauty and light.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Shroudslip Nighthawk",
+      "Description": "A renowned nocturnal bird trainer, working with rare species from dark planets.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Murkfade Sableprowler",
+      "Description": "A filmmaker who creates noir films set in somber and mysterious landscapes.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Gloomwarp Shadewarp",
+      "Description": "An astronomer who discovered a method to observe stars through dense cosmic fog.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Gloomhaunt Eclipseshadow",
+      "Description": "A paranormal investigator exploring the mysteries of shadowy apparitions.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadegrin Darkleech",
+      "Description": "An actor famous for his roles in films depicting life on shadowed worlds.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Klyxen Yxarox",
+      "Description": "A composer whose symphonies mimic the sounds of distant galaxies.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yykorx Lyxan",
+      "Description": "A political leader advocating for the rights of inhabitants of remote planets.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxoryn Yylax",
+      "Description": "A psychologist specializing in the mental health of long-term space travelers.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Luminous Sparkleweave",
+      "Description": "A weaver whose fabric designs incorporate shimmering, light-reflective threads.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Lumincore Glitz",
+      "Description": "A jewelry maker who incorporates tiny LEDs into her sparkling designs.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Echofade Spiritbind",
+      "Description": "A spiritual guide who helps individuals connect with their lost loved ones.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Ghostel Mindshroud",
+      "Description": "A counselor who helps people confront their innermost fears in a gentle, guiding manner.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Shadewraith Visioncast",
+      "Description": "An inventor of a device that allows for the visualization of psychic energy.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Mindhaunt Spectralglow",
+      "Description": "A guide who leads individuals through spiritual journeys to discover inner light.",
+      "Race": "zorax"
+    }
+  ],
+  "crewSecurityChief": [
+    {
+      "Name": "Clawthorn",
+      "Description": "Known for their expertise in crafting and wielding coral-based weaponry.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Squidhart",
+      "Description": "A renowned poet, capturing the essence of the ocean’s beauty in verse.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Barnaclebrawn",
+      "Description": "A charismatic leader of an underwater community, known for their wisdom and fairness.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Kelpcleaver",
+      "Description": "A renowned underwater photographer, capturing the beauty of the ocean depths.",
+      "Race": "craw"
+    },
+    {
+      "Name": "DB3 EB3",
+      "Description": "A pioneer in the field of robotics, known for blending form and function in their designs.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Mode Node",
+      "Description": "Innovator of a modular operating system, adaptable to various hardware platforms.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Bit Fit",
+      "Description": "Creator of a compact digital storage solution, revolutionizing data portability.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Petrifyra",
+      "Description": "A geologist specializing in the study of petrification and mineralization processes.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Mantlecrush",
+      "Description": "A seismologist known for her work in predicting volcanic eruptions.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Stompax",
+      "Description": "A legendary figure who once stopped a rampaging mech with his bare hands.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Coil Crinkle",
+      "Description": "A physicist who developed a groundbreaking theory on the elasticity of metal coils.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Muddle Muff",
+      "Description": "A children's toy maker, creating whimsical mechanical toys that delight and educate.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Flashgrin Daughter of Gleamsmile",
+      "Description": "A social media star known for her dazzling smile that can brighten any room.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Radiantmind Son of Lusterthink",
+      "Description": "A psychologist who specializes in color therapy to boost mental well-being.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Prismgleam Son of Lightspark",
+      "Description": "A light show designer whose work combines prisms and lasers to create stunning displays.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Twinkleshard Son of Glistenspike",
+      "Description": "A jeweler who crafts items that sparkle with an intensity that rivals stars.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Mistcloak Phantasmgrin",
+      "Description": "A comedian known for his dark humor that brings light to gloomy topics.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Nightshade Gloomwhisper",
+      "Description": "A poet whose verses capture the essence of the night and its serene beauty.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadowmeld Darkstrider",
+      "Description": "An ultra-marathon runner renowned for his night-time endurance races.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Duskstalker Phantombinder",
+      "Description": "A historian specializing in the study of civilizations that thrived in dark environments.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadowbind Wraithcloak",
+      "Description": "A magician known for his mastery of illusions and shadow manipulation.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Klyxar Yxxol",
+      "Description": "A linguist who developed a universal translator for deep space communication.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yyronx Xxylion",
+      "Description": "A space architect who designs sustainable habitats for life in zero gravity.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Prisma Lightbraid",
+      "Description": "A hair stylist known for creating dazzling, light-infused hair braids.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Tint Spectrumlight",
+      "Description": "A chemist who developed a paint that changes color based on light exposure.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Vibrant Raygleam",
+      "Description": "A light show artist known for her vibrant and dynamic public performances.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Glare Reflecta",
+      "Description": "An interior designer known for using reflective surfaces to enhance natural light.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Rayshimmer Luster",
+      "Description": "A makeup artist known for her use of shimmering, light-reflecting products.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Mindrift Palewisp",
+      "Description": "A navigator known for his ability to find safe paths through dangerous cosmic anomalies.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Xorlan Dreamflux",
+      "Description": "A sleep researcher specializing in the study of dreams and their effects on reality.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Zoraxar Kaleido",
+      "Description": "A mathematician who visualizes complex equations in kaleidoscopic patterns.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Spectervox Psybeam",
+      "Description": "A musician who composes symphonies that resonate with listeners' psychic frequencies.",
+      "Race": "zorax"
+    }
+  ],
+  "crewTacticalOfficer": [
+    {
+      "Name": "Coralhelm",
+      "Description": "A guardian of the Great Barrier, instrumental in preserving rare underwater species.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Mordrex",
+      "Description": "A biologist who specializes in the study of bioluminescent creatures.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Reefguard",
+      "Description": "A champion of coral reef conservation, leading efforts against pollution.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Shellheart",
+      "Description": "A healer known for their knowledge of medicinal seaweeds and oceanic herbs.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Surgeclaw",
+      "Description": "An expert in sustainable fishing practices, teaching others to respect ocean life.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Saltshell",
+      "Description": "A researcher dedicated to the study of ocean currents and their impact on marine life.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Data Prata",
+      "Description": "Renowned for their work in big data analytics, making sense of vast information landscapes.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Fuse Muse",
+      "Description": "Developer of a fuse system that significantly reduced electrical malfunctions.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Plug Tug",
+      "Description": "Creator of a universal adapter plug, simplifying electronic device connectivity.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Cache Match",
+      "Description": "A leader in cache memory optimization, enhancing computing efficiency.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Scalewhisper",
+      "Description": "A linguist known for deciphering ancient languages using subtle tonal variations.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Terracurl",
+      "Description": "An environmentalist who led a successful campaign to restore a heavily eroded landscape.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Vipervine",
+      "Description": "An agriculturalist who cultivated a vine that can grow in arid, inhospitable terrains.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Sedimentlash",
+      "Description": "A sedimentologist who uncovered secrets about Earth's history through sediment layers.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Fiercemaul",
+      "Description": "A revered guardian of ancient ruins, known for his unwavering vigilance and strength.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Gravelfist",
+      "Description": "A miner who can crush the hardest space rocks with his bare hands.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Ragecrash",
+      "Description": "A war hero who turned the tide in the Battle of Red Nebula.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Heavysmash",
+      "Description": "A demolitionist who specializes in controlled explosions on hazardous planets.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Solidstomp",
+      "Description": "A constructor of the most formidable defense systems in the galaxy.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Tress Tinker",
+      "Description": "A hairstylist who combines ancient techniques with modern mechanics for stunning results.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Sparklevein Daughter of Glittershade",
+      "Description": "A vascular surgeon who developed a technique using light to heal wounds.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Glimmershade Daughter of Shadowgleam",
+      "Description": "An undercover agent skilled in blending into shadows despite her shimmering appearance.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Opalgleam Son of Gemshine",
+      "Description": "A horticulturist who crossbreeds plants to produce glowing, opalescent flowers.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Crystalshaper Son of Gemmolder",
+      "Description": "A sculptor whose works are made entirely of malleable, shape-shifting crystals.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Wraithar Fogweaver",
+      "Description": "A weaver who creates fabrics that blend perfectly into foggy landscapes.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Grimveil Nightshroud",
+      "Description": "A storyteller whose tales of the night are legendary across many planets.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Xxalyn Yyrkox",
+      "Description": "An artist whose work is inspired by the constellations of distant star systems.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yylaxar Xxoryn",
+      "Description": "A biologist who discovered a cure for a disease affecting multiple species.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Nebula Glint",
+      "Description": "An artist known for her paintings that capture the ethereal beauty of nebulae.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Psionica Hazeveil",
+      "Description": "A diplomat skilled in creating peaceful resolutions through telepathic empathy.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Spectral Mindclasp",
+      "Description": "An innovator in the field of telekinetic neurosurgery, performing operations with thought.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Shade Whispermind",
+      "Description": "A librarian who catalogs the whispers of ancient texts in an interstellar archive.",
+      "Race": "zorax"
+    }
+  ],
+  "crewCommunicationsOfficer": [
+    {
+      "Name": "Darkthur",
+      "Description": "A stealthy night hunter in the ocean's depths, feared by even the mightiest predators.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Finblade",
+      "Description": "A swift warrior, adept in using the currents for surprise attacks against foes.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Wavecrest",
+      "Description": "A record-setting deep diver, famous for reaching previously unreachable depths.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Tidebreaker",
+      "Description": "A celebrated hero for their role in rescuing sailors from a sunken submarine.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Floodreaver",
+      "Description": "An activist leading efforts to clean up oil spills and protect marine habitats.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Glitch Switch",
+      "Description": "An AI developer known for creating self-learning systems that adapt and evolve.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Marblecoil",
+      "Description": "A sculptor renowned for their lifelike statues, carved from single marble blocks.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Shardfang",
+      "Description": "A renowned dentist known for pioneering a pain-free tooth extraction method.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Boulderslink",
+      "Description": "An architect who designs buildings that seamlessly blend into rocky landscapes.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Cliffhiss",
+      "Description": "A climber who set records for scaling some of the world's most daunting cliffs.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Kramex",
+      "Description": "A strategist who engineered the victory in the Battle of the Nebula Siege.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Vasthulk",
+      "Description": "A giant among his people, known for his contributions to building megastructures.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Hardclash",
+      "Description": "A gladiator whose legendary battles are studied in military academies.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Hulkslam",
+      "Description": "A space miner known for breaking through impenetrable asteroid fields.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Chain Chew",
+      "Description": "A skilled mechanic famous for repairing and maintaining ancient chain-driven machines.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Mystic Moustachio",
+      "Description": "A mystical figure revered for his wisdom and unique mustache, believed to possess magical properties.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Toggle Tuft",
+      "Description": "A tinkerer famous for creating gadgets that can toggle between multiple functions.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Lustrouslimb Son of Glossyarm",
+      "Description": "A bodybuilder who promotes body positivity in the galaxy.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Lusterbeam Son of Glossray",
+      "Description": "A laser engineer known for developing non-lethal beam weaponry.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Darkslip Mistbind",
+      "Description": "A specialist in developing equipment for navigation in zero-visibility conditions.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Duskhunter Miststitch",
+      "Description": "A hunter known for his skill in tracking prey in mist-covered terrains.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Mistshade Eclipsesneak",
+      "Description": "A spelunker who has mapped some of the largest cave systems in the galaxy.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Lyxxar Yyklon",
+      "Description": "A diplomat renowned for brokering peace among conflicting alien species.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yyklarx Yxlyon",
+      "Description": "A space explorer who led the first successful expedition to a black hole's edge.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxylar Yykrox",
+      "Description": "A cybernetic engineer who created advanced prosthetics for interstellar travelers.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yxolan Klyxar",
+      "Description": "A xenobiologist who discovered new life forms in the depths of space.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxarlon Yylox",
+      "Description": "An astronomer who discovered a new comet with a unique orbit.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Lyxornar Yykax",
+      "Description": "A meteorologist who developed a system to predict weather on alien worlds.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxolynar Yykar",
+      "Description": "A philanthropist who funds missions to bring resources to underdeveloped planets.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Phasmal Thoughtshroud",
+      "Description": "Known for his meditative techniques that cloak thoughts, making them unreadable.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Visionar Wraithstream",
+      "Description": "An artist known for his streams of consciousness that manifest in spectral displays.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Zarlax Nebuloom",
+      "Description": "An astrophysicist who interprets the nebulous formations of distant galaxies.",
+      "Race": "zorax"
+    }
+  ],
+  "crewNavigator": [
+    {
+      "Name": "Deepsworn",
+      "Description": "An explorer who discovered and studied the mysterious sunken city of Atlantis.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Tentacrest",
+      "Description": "A specialist in deep-sea camouflage, capable of blending into any underwater environment.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Seaforge",
+      "Description": "A trailblazer in underwater construction technology, building sustainable habitats.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Script Crypt",
+      "Description": "Developer of a secure script encryption method, protecting against cyber threats.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Signal Pignal",
+      "Description": "A pioneer in the field of quantum signaling, enhancing communication security.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Byte Flight",
+      "Description": "A specialist in aerial drone photography, capturing stunning visuals from new heights.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Array Sway",
+      "Description": "Known for their innovative array management system in data centers.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Euryphermone",
+      "Description": "An herbalist specializing in ancient remedies derived from petrified plants.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Mosaicfang",
+      "Description": "A master jeweler known for creating intricate mosaics from rare and precious gems.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Venomyst",
+      "Description": "A toxicologist who developed a comprehensive database of venomous substances.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Cobrastare",
+      "Description": "An optician who created a lens capable of seeing through thick mists and fogs.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Obsidihiss",
+      "Description": "A ceramist known for her unique, obsidian-glazed pottery.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Tectonicslithe",
+      "Description": "An expert in plate tectonics, contributing to the understanding of earthquake mechanisms.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Heftclaw",
+      "Description": "Known for his pioneering work in the development of heavy-lifting exoskeletons.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Slamroar",
+      "Description": "The founder of an elite academy that trains warriors in ancient martial arts.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Titanfist",
+      "Description": "A mercenary whose fists are registered as lethal weapons in 12 star systems.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Ironcrunch",
+      "Description": "An inventor of a revolutionary method to smelt and forge meteorite iron.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Largemight",
+      "Description": "A leader in the movement to bring strength and stability to troubled regions.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Fuzz Flintlock",
+      "Description": "A sharpshooter famous for his precision and quick draw in intergalactic duels.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Loom Locks",
+      "Description": "A master locksmith who can crack any ancient lock with his unique set of tools.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Shinyback Son of Glossyhunch",
+      "Description": "An athlete known for his shimmering protective gear that deflects all harm.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Twinkletoe Daughter of Starfoot",
+      "Description": "A ballet dancer renowned for her graceful movements and twinkling footwork.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Facetfrown Son of Glintgrim",
+      "Description": "A psychologist specializing in facial expression recognition in intergalactic species.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Glintstride Daughter of Shimmerstep",
+      "Description": "A fashion model known for her walk that mimics the fluidity of light.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Eclipso Blurshade",
+      "Description": "An illusionist known for creating captivating visual distortions in theater productions.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Phantomshroud Nightveil",
+      "Description": "A designer of cloaks that provide protection and concealment in nocturnal environments.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Yykaxar Xxylon",
+      "Description": "A chef who specializes in preparing exotic dishes from across the galaxy.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Lyxanar Yxklyx",
+      "Description": "An artist creating sculptures that defy gravity and can only exist in space.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Kaleido Brightfacet",
+      "Description": "A kaleidoscope maker, crafting intricate designs that play with light and color.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Phantasmal Dreamwisp",
+      "Description": "A dream interpreter whose insights have guided many through complex life decisions.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Psykara Vortexia",
+      "Description": "A leader in the study of psychic phenomena within vortexes and energy fields.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Shade Spectervox",
+      "Description": "A broadcaster who can transmit thoughts and emotions directly into the minds of others.",
+      "Race": "zorax"
+    }
+  ],
+  "crewHelmsman": [
+    {
+      "Name": "Galahadox",
+      "Description": "A renowned herbalist, known for concocting remedies from deep-sea plants.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Inksworn",
+      "Description": "A master of underwater inks, famous for their exquisite and detailed sea charts.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Galleonbinder",
+      "Description": "A leader in the fight against coral bleaching and ocean acidification.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Gear Near",
+      "Description": "Developed a new alloy for machinery, known for its incredible strength and versatility.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Scan Plan",
+      "Description": "Developed an advanced scanning technology for medical diagnostic systems.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Ping Ring",
+      "Description": "Renowned for their cutting-edge work in satellite communication signal refinement.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Dock Lock",
+      "Description": "A harbormaster software developer, streamlining port operations globally.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Enchantusa",
+      "Description": "Known for her enchanting melodies that can soothe even the wildest of creatures.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Gorgofreeze",
+      "Description": "A climatologist who studies the effects of extreme cold on mountainous terrains.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Gritmaw",
+      "Description": "An expert in crafting armors from the hardest known materials in the galaxy.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Thunderbulk",
+      "Description": "A space engineer who designs ships capable of withstanding thunderous cosmic storms.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Maxx Hairold",
+      "Description": "Known for his extravagant hair styles that incorporate elements of steampunk fashion.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Spring Swirl",
+      "Description": "An innovator in spring technology, creating springs that can store unprecedented amounts of energy.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Stache Steamson",
+      "Description": "A steam engineer known for designing some of the most efficient steam engines in the galaxy.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Tinker Tassel",
+      "Description": "A gadgeteer famous for his ability to fix and improve any mechanical device.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Puff Piston",
+      "Description": "An engineer who specializes in creating high-efficiency combustion engines.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Spindle Spin",
+      "Description": "An inventor of a spinning machine that can weave the toughest materials into fabric.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Fleece Fiddle",
+      "Description": "A musician who creates soothing melodies with her unique mechanical instruments.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Flarewatch Daughter of Blazeobserver",
+      "Description": "A firefighter who developed a flame-resistant material that emits warning flares.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Darkwhirl Shadowcoil",
+      "Description": "An artist whose sculptures seem to twist and turn in shadowy forms.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Stealthshiver Gloomdart",
+      "Description": "A security expert known for his innovative stealth technology in surveillance systems.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Sablewisp Ghoststalker",
+      "Description": "A mystic known for his spiritual retreats in the darkest corners of the universe.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Klyxon Yxarly",
+      "Description": "A mathematician known for solving complex equations related to wormhole travel.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxarlyx Yylkor",
+      "Description": "A historian documenting the chronicles of ancient interstellar empires.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yylarx Xxokon",
+      "Description": "A philosopher known for his theories on the existence of parallel universes.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yykronx Xxalor",
+      "Description": "A geologist who studies the formation of planets and moons.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxalon Yykarx",
+      "Description": "A pilot known for navigating through asteroid fields with unmatched skill.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Chromix Luxstrand",
+      "Description": "A textile artist famous for incorporating luminescent threads into luxurious fabrics.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Opal Essenceflare",
+      "Description": "A perfumer who creates scents that evoke the essence of opalescent light.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Spark Prismtail",
+      "Description": "A costume designer famous for her use of reflective materials that mimic the tail of a comet.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Phantom Seerpath",
+      "Description": "A pathfinder known for his uncanny ability to guide travelers through psychic terrain.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Echo Spiritweave",
+      "Description": "A craftsman who weaves materials imbued with psychic energy for healing purposes.",
+      "Race": "zorax"
+    }
+  ],
+  "crewImporterExporter": [
+    {
+      "Name": "Gwainox",
+      "Description": "An esteemed scholar of ancient maritime legends and lore.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Tritonclash",
+      "Description": "An inventor of a device that aids in communication between different marine species.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Beelarix Eebarix",
+      "Description": "Known for their innovative approach to interstellar navigation systems.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Link Blink",
+      "Description": "A master of network connectivity, ensuring seamless communication across vast distances.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Grind Find",
+      "Description": "A grinding machine innovator, known for precision and efficiency in manufacturing.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Spin Kin",
+      "Description": "Creator of a compact and efficient kinetic energy storage device.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Coilshiver",
+      "Description": "Renowned for inventing a device that can detect seismic activity with remarkable precision.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Crystallix",
+      "Description": "A crystallographer who discovered a new form of luminescent quartz deep underground.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Stonemaw",
+      "Description": "A survival expert who teaches techniques for enduring harsh, stony environments.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Rigidclasp",
+      "Description": "A locksmith renowned for his indestructible, stone-based locking mechanisms.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Lapidarcoil",
+      "Description": "A paleontologist who discovered a new species of prehistoric reptile in ancient rock layers.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Thundarx",
+      "Description": "A weather controller who can summon storms to protect his planet.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Ponderousbellow",
+      "Description": "A voice of authority in the Galactic Council, known for his booming pronouncements.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Goggle Grizzle",
+      "Description": "An expert in crafting high-performance goggles for extreme environmental conditions.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Whisker Welder",
+      "Description": "A blacksmith revered for crafting tools that can withstand extreme heat and pressure.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Twine Tumble",
+      "Description": "A textile artist who weaves tales and stories into her mesmerizing fabric designs.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Asymmetron Daughter of Unequaleyed",
+      "Description": "Known for her contributions to the field of asymmetric technology and innovation.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Clearbrow Son of Translucentfore",
+      "Description": "A forensic scientist specializing in transparent evidence analysis.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Blackwhisper Voidstalker",
+      "Description": "A guide who leads expeditions into the void regions of uncharted space.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Dimshroud Fogcrawler",
+      "Description": "An explorer known for his expeditions into the dense fog of unexplored planets.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Ghostveil Shadowleech",
+      "Description": "A researcher studying the unique ecosystems of shadow-drenched worlds.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Klaxon Yykorx",
+      "Description": "An astrophysicist known for groundbreaking research on binary star systems.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yykarx Lyxkor",
+      "Description": "A quantum physicist known for groundbreaking work in subatomic energy fields.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxolyn Yykarx",
+      "Description": "A conservationist working to protect endangered species across the galaxy.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yxalyn Xxorkar",
+      "Description": "A neuroscientist studying the effects of space travel on the human brain.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxylon Klyxar",
+      "Description": "An inventor of a device that can predict solar flares and protect space colonies.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Klyxyn Yxarlor",
+      "Description": "An engineer who designed a spacecraft capable of interstellar travel.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Facet Flashform",
+      "Description": "An architect who designs buildings with surfaces that change color with the light.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Gleam Spiralight",
+      "Description": "A lighting engineer who developed a new technology for spiral light projections.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Psygloom Spectravision",
+      "Description": "A filmmaker who creates virtual reality experiences based on psychic visions.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Ethermind Silentstorm",
+      "Description": "An astronomer who uses psychic energy to enhance the power of telescopes.",
+      "Race": "zorax"
+    }
+  ],
+  "crewScienceOfficer": [
+    {
+      "Name": "Jaaryx",
+      "Description": "A diplomat who has brokered peace among various underwater factions.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Brinewarden",
+      "Description": "A key figure in establishing the first underwater nature reserve.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Drive Hive",
+      "Description": "Innovator of a high-speed transportation network, utilizing advanced magnetic levitation.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Eelorin Aelorin",
+      "Description": "Known for their groundbreaking research in quantum entanglement communication.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Port Sort",
+      "Description": "A key figure in port management software, streamlining global logistics operations.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Spark Lark",
+      "Description": "Known for their whimsical yet practical designs in urban electric transport.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Feed Speed",
+      "Description": "Developer of an AI-driven platform for personalized digital content feeds.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Hisswhirl",
+      "Description": "An expert in aerodynamics, specializing in the study of whirlwinds and tornadoes.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Snakewhisper",
+      "Description": "A zoologist specializing in the communication patterns of serpentine creatures.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Silicascreech",
+      "Description": "An artist who creates stunning sand sculptures that withstand the test of time.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Whirl Wooly",
+      "Description": "A textile expert famous for spinning the finest and most durable wool in the galaxy.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Gearstrand Straggler",
+      "Description": "A fabricator known for his ability to weave complex machinery into wearable technology.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Clank Curl",
+      "Description": "A craftsman known for his ability to meld clanking metal into fluid artistic forms.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Swatch Snarl",
+      "Description": "A fashion designer known for his ability to blend vibrant colors into mechanical wearables.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Jewelstride Son of Gemwalk",
+      "Description": "An Olympic runner known for his incredible speed and endurance.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Mirrorbrow Daughter of Reflectforehead",
+      "Description": "An astronomer known for her detailed studies of reflective celestial bodies.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Luminlash Daughter of Glowwhip",
+      "Description": "A beautician known for her eyelash extensions that shimmer under any light.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Shardbright Daughter of Lusterlight",
+      "Description": "An interior designer known for her use of light-reflective surfaces to brighten spaces.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Nightmire Darkwhisper",
+      "Description": "A composer of haunting melodies that resonate in the depths of space.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadefang Umbrawisp",
+      "Description": "A biologist who studies the predatory techniques of deep-sea creatures.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Yxarlyx Klyxon",
+      "Description": "A musician whose instruments can be played in the vacuum of space.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxarlor Yylaxar",
+      "Description": "A physicist who made a breakthrough in understanding dark matter.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Gemstone Sunspark",
+      "Description": "An astrophotographer whose images capture the dazzling beauty of solar flares.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Jewel Raybeam",
+      "Description": "A laser technician who creates stunning visual art using focused light beams.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Clairvoy Shadowmeld",
+      "Description": "An expert in stealth operations, able to blend seamlessly into any environment.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Ectoplasmic Foresight",
+      "Description": "A visionary with the rare ability to predict future events with stunning accuracy.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Spectrix Visionfade",
+      "Description": "An optometrist who developed a technique for improving vision through mental focus.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Spectral Dreamseer",
+      "Description": "A sage known for his ability to see the true essence of individuals' dreams and aspirations.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Vaporthought Shadowmind",
+      "Description": "A philosopher known for his meditative practices that explore the mind's depths.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Aura Etherealm",
+      "Description": "A designer of ethereal spaces that promote tranquility and mental clarity.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Palewisp Ghostmeld",
+      "Description": "A teacher who imparts knowledge through gentle whispers in the minds of his students.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Ethereal Mindmeld",
+      "Description": "A therapist known for his revolutionary technique of psychic healing.",
+      "Race": "zorax"
+    }
+  ],
+  "crewScavenger": [
+    {
+      "Name": "Knightshale",
+      "Description": "An architect of underwater structures that withstand the mightiest ocean currents.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Lancelarx",
+      "Description": "A skilled jouster in underwater tournaments, undefeated in the Coral Arena.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Scalespear",
+      "Description": "An expert in underwater acoustics, using sound waves for navigation and communication.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Whirlmaw",
+      "Description": "A renowned chef, known for preparing the most exquisite dishes from deep-sea delicacies.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Marlinpike",
+      "Description": "A tactician who led a successful campaign against an invasive species threatening the reefs.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Stormfin",
+      "Description": "A respected elder in the underwater community, known for resolving disputes peacefully.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Cache Stache",
+      "Description": "Creator of a groundbreaking memory storage solution, revolutionizing data archiving.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Gazevenom",
+      "Description": "Developed a new anti-venom that works effectively against a variety of toxic substances.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Sthenoaroma",
+      "Description": "A perfumer known for creating scents that evoke memories of ancient forests.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Granitegrip",
+      "Description": "A geophysicist who developed new methods for extracting minerals from granite.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Squatmire",
+      "Description": "An underground fighter known for his resilience in the subterranean rings.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Gearlock Groove",
+      "Description": "A musician who creates unique rhythms and beats using a collection of mechanical instruments.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Georgia Cowizzle",
+      "Description": "A charismatic leader in the trading guilds, known for her shrewd negotiation skills.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Spiritdancer Shaggy",
+      "Description": "A dancer who combines ancient rituals with modern music, creating mesmerizing performances.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Voodoo Von Fuzz",
+      "Description": "A mystic known for his ability to commune with machines and understand their language.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Frolic Fringe",
+      "Description": "A performance artist known for incorporating mechanical elements into her dance routines.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Diamondar Son of Prismpeak",
+      "Description": "An architect famous for his designs inspired by the natural geometry of crystals.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Glarepaw Son of Gazeclaw",
+      "Description": "An animal trainer who has a special bond with creatures from multiple galaxies.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Jewelook Daughter of Gemheart",
+      "Description": "A geologist renowned for her groundbreaking research on heart-shaped gems.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Spikemind Daughter of Sharpcrest",
+      "Description": "A mathematician famous for her theories on the geometry of spikes and edges.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Shadex Vanishar",
+      "Description": "An espionage expert, famous for his ability to vanish without a trace.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadeveil Murkloom",
+      "Description": "A botanist specializing in plants that flourish in low-light environments.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadewhisper Murkstride",
+      "Description": "A linguist who has deciphered ancient scripts found in dark caves.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Lyxorn Yykax",
+      "Description": "A horticulturist specializing in cultivating plants in alien ecosystems.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Klyxar Yxorn",
+      "Description": "A botanist researching plant adaptations in low-oxygen environments.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Klyxalor Yxarn",
+      "Description": "A technologist who invented a highly efficient solar energy collector.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yykarlyn Xxoryx",
+      "Description": "A teacher who developed an educational program for children born in space.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Glimmera Refractia",
+      "Description": "A jewelry designer known for her refractive gemstone creations that scatter light beautifully.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Shard Prismheart",
+      "Description": "A heart surgeon who developed a technique using light-guided instruments.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Glarebeam Crystal",
+      "Description": "A scientist who developed a crystal-based solar panel that efficiently harnesses light.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Phantom Kineticstream",
+      "Description": "A researcher in kinetic energy manipulation, able to move objects with his mind.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Spectral Whisper",
+      "Description": "A renowned psychic who helps individuals connect with the spiritual realm.",
+      "Race": "zorax"
+    }
+  ],
+  "crewCargoSpecialist": [
+    {
+      "Name": "Krakenarm",
+      "Description": "A veteran of the Kraken Wars, known for their bravery and strategic prowess.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Tidestrike",
+      "Description": "A skilled navigator, able to traverse the most dangerous underwater currents.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Foamrider",
+      "Description": "A celebrated racer, known for their incredible speed in underwater currents.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Code Node",
+      "Description": "Developed an advanced programming language that is now a standard in AI development.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Stack Hack",
+      "Description": "A key developer of an algorithm for optimizing digital content management.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Rattlestone",
+      "Description": "An archaeologist famous for uncovering ancient ruins using sound vibration technology.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Scalesight",
+      "Description": "An optometrist who invented a new type of lens to enhance night vision.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Talonshard",
+      "Description": "An ornithologist known for studying the flight patterns of birds in rocky terrains.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Constrictorstone",
+      "Description": "An expert in creating sustainable habitats in rocky, uninhabitable areas.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Chiselgrin",
+      "Description": "A historian specializing in the study of ancient civilizations' use of stone tools.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Grimthar",
+      "Description": "A hero who saved his planet from an asteroid impact using sheer brute strength.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Powergon",
+      "Description": "A scientist who harnessed the power of neutron stars for clean energy.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Stonepunch",
+      "Description": "A hero who famously deflected a comet from colliding with his home world.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Steambeard Swirl",
+      "Description": "A legendary explorer who braved the harshest environments with his trusty steam-powered beard.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Bristle Blaster",
+      "Description": "Creator of a mechanical hairbrush that has become a sensation in grooming circles.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Gemeye Son of Jewelgaze",
+      "Description": "A gemologist who has identified several new types of interstellar gems.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Opalgaze Son of Pearlview",
+      "Description": "A philosopher who contemplates the mysteries of the universe through opal lenses.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Gleamcrest Son of Glowridge",
+      "Description": "A metallurgist known for developing a reflective alloy that stays cool under intense heat.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Mirageon Ghostwisp",
+      "Description": "A spectral investigator specializing in solving mysteries in haunted space stations.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadowmurmur Grimfade",
+      "Description": "A psychologist specializing in the study of fear and its effects in low visibility.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Stealthgloom Shadowseer",
+      "Description": "A clairvoyant known for his accurate predictions under the cover of darkness.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadowcloak Veil",
+      "Description": "An expert in creating optical illusions that make objects appear to vanish.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Gloomfade Mist",
+      "Description": "A renowned playwright known for his tragic plays set in mysterious, fog-laden settings.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Yylox Xxarlyn",
+      "Description": "An archaeologist who unearthed ancient artifacts from long-lost civilizations.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yylkorx Xxarn",
+      "Description": "A filmmaker who creates documentaries about life in different star systems.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Glint Auraflash",
+      "Description": "A lighting designer famous for his installations that create mesmerizing auroral effects.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Radiant Gemluster",
+      "Description": "A gem cutter renowned for his skill in enhancing the natural luster of stones.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Spectrum Starglint",
+      "Description": "An astronomer known for her research on the color spectrum of distant stars.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Crystal Luminshade",
+      "Description": "A fashion designer who incorporates luminous fibers into evening wear.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Xaroz Mindweave",
+      "Description": "A psychotherapist known for weaving intricate mental tapestries to heal the mind.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Wispwhirl Psyshadow",
+      "Description": "A therapist who uses psychic whirlwinds to clear mental blockages and promote healing.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Visionshade Phantasm",
+      "Description": "A researcher who studies the phantasmal aspects of light and its effects on perception.",
+      "Race": "zorax"
+    }
+  ],
+  "crewOperationsExpert": [
+    {
+      "Name": "Oceangale",
+      "Description": "A meteorologist who can predict underwater storms with uncanny accuracy.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Waveblade",
+      "Description": "A master blacksmith, forging weapons and tools from underwater minerals.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Beam Team",
+      "Description": "An expert in laser communication technologies, pioneering new methods of data transfer.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Byte Sight",
+      "Description": "A specialist in data visualization and cybersecurity, safeguarding crucial information.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Wire Spire",
+      "Description": "An electrical engineer who revolutionized power transmission efficiency.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Seducoil",
+      "Description": "An engineer who designed a revolutionary coiling mechanism used in mechanical clocks.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Serpencharme",
+      "Description": "A botanist who discovered a rare, medicinal herb that grows only in shadowy caves.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Massgorge",
+      "Description": "An explorer known for his expeditions into the heart of black holes.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Mightmar",
+      "Description": "A revered trainer of the elite intergalactic heavyweight champions.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Musclex",
+      "Description": "The inventor of a muscle-enhancement serum used by athletes across the galaxy.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Sturdwrath",
+      "Description": "A tactician known for his impregnable defense strategies in space warfare.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Warvex",
+      "Description": "A hero celebrated for single-handedly averting a galactic war.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Sternforce",
+      "Description": "A general renowned for his unyielding force in the face of overwhelming odds.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Cog Curl",
+      "Description": "Renowned for his artistic sculptures created entirely from interlocking cogs and gears.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Turbo Twirl",
+      "Description": "An adrenaline junkie known for his high-speed pursuits in his custom-built turbo vehicles.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Wrench Whisker",
+      "Description": "An inventor of a multi-purpose tool that became essential for every mechanic's toolkit.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Tuft Tweak",
+      "Description": "Known for his eccentric hairstyles that incorporate mechanical elements.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Gemfist Son of Jewelknuckle",
+      "Description": "A skilled jeweler known for crafting intricate pieces with unbreakable gemstones.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Glinteye Daughter of Sparklelook",
+      "Description": "A photographer whose work captures the subtle interplay of light and shadow.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Obscuron Hazeveil",
+      "Description": "A meteorologist who studies the dense hazes of gas giants and nebulae.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Duskhide Creepshroud",
+      "Description": "A survivalist expert in navigating through treacherous, shadowy terrains.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Umbrafade Slinknight",
+      "Description": "A researcher specializing in the study of creatures that thrive in perpetual darkness.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Fogreaver Shadestep",
+      "Description": "A conservationist working to preserve the fog ecosystems of his home planet.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Mistgloom Shadowgaze",
+      "Description": "An artist whose paintings capture the subtle interplay of light and shadow.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Sablecloak Nightwhisper",
+      "Description": "A cloak maker famous for his garments that blend seamlessly into the night.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shadowfang Gloomtalon",
+      "Description": "An archer known for his impeccable aim in near-complete darkness.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Lyxkor Yxlar",
+      "Description": "A cartographer who mapped the uncharted territories of the Outer Rim.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Auroralis Colorbeam",
+      "Description": "A renowned painter whose work captures the vibrant colors of auroras.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Shimmer Spectrumeye",
+      "Description": "An optometrist known for her work in enhancing color perception in vision.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Spectrum Heart",
+      "Description": "A heart surgeon known for her work in pioneering light-based surgical techniques.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Echowraith Minddrift",
+      "Description": "A ghost hunter renowned for his ability to communicate and negotiate with spirits.",
+      "Race": "zorax"
+    }
+  ],
+  "crewBountyHunter": [
+    {
+      "Name": "Pearlshield",
+      "Description": "A protector of rare oceanic pearls, fighting off pirates and treasure hunters.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Tidefury",
+      "Description": "An activist fighting against overfishing and for the protection of marine life.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Abyssclad",
+      "Description": "A craftsman creating stunning sculptures from salvaged shipwreck materials.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Deepe Epeepe",
+      "Description": "Specializes in deep sea exploration robots, capable of withstanding extreme pressures.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Loop Swoop",
+      "Description": "Innovator in loop quantum gravity, providing insights into the fabric of spacetime.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Pythonix",
+      "Description": "An ophiologist who has discovered several new species of pythons in remote jungles.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Slithergleam",
+      "Description": "An artist famous for her luminescent paintings that seem to move in the light.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Gritscale",
+      "Description": "A craftsman specializing in creating durable tools from naturally occurring abrasives.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Crushlon",
+      "Description": "A demolition expert who specializes in safely collapsing dangerous space structures.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Peakstrong",
+      "Description": "A mountaineer who first scaled the unclimbable peaks of Planet Everestus.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Prowldoom",
+      "Description": "A stealth operative known for his silent but deadly approach in critical missions.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Ragemore",
+      "Description": "A revolutionary leader who fought for justice in the Outer Rim Wars.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Ironsmite",
+      "Description": "A warrior whose legendary battles have inspired countless epics.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Latch Lurk",
+      "Description": "A security expert who specializes in creating undetectable mechanical traps.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Spritz Spark",
+      "Description": "A chemist who developed a spray that can instantly cool overheated machinery.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Gleamstride Son of Shinestride",
+      "Description": "A travel vlogger known for his expeditions through the brightest galaxies.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Luminousbraid Daughter of Lightweave",
+      "Description": "A hair stylist famous for her intricate braids that seem to capture and reflect light.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Phantomskulk Grimtrace",
+      "Description": "An author of thrilling ghost stories based on his adventures in abandoned space colonies.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Gloomstride Slinkshroud",
+      "Description": "A dancer whose performances are said to be so fluid, they resemble moving shadows.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Nightfang Umbrahaunt",
+      "Description": "A researcher of nocturnal creatures, uncovering secrets of life in darkness.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Xxoryx Yylkar",
+      "Description": "A geneticist known for his work on adapting human life to extraterrestrial environments.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxylonar Yykarx",
+      "Description": "A writer whose science fiction novels have become a guide for space travelers.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Klyxoryx Yxalor",
+      "Description": "An ecologist dedicated to preserving the delicate ecosystems of alien planets.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Halo Lightcurve",
+      "Description": "A physicist who developed a theory explaining the curves and twists of light waves.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Irisia Rainbowgleam",
+      "Description": "A fashion designer renowned for her iridescent clothing that changes color in different lights.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Neon Shardhue",
+      "Description": "A neon artist famous for his vibrant, pulsating light installations.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Solara Hueswirl",
+      "Description": "A landscape designer whose gardens are known for their play of colors and light.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Starshine Luminar",
+      "Description": "A renowned astronomer whose work has led to the discovery of several habitable exoplanets.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Aether Whispercast",
+      "Description": "A communicator known for his ability to transmit thoughts over vast distances.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Psyphade Shadowgaze",
+      "Description": "A detective who uses psychic abilities to solve intricate and mysterious cases.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Wraith Psychstare",
+      "Description": "A psychic detective whose intense stare can unravel the most complex mysteries.",
+      "Race": "zorax"
+    }
+  ],
+  "crewDiplomat": [
+    {
+      "Name": "Pendraxon",
+      "Description": "A historian chronicling the rise and fall of ancient underwater civilizations.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Shellsunder",
+      "Description": "A skilled diver, known for retrieving lost items from the ocean floor.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Eelox Weelox",
+      "Description": "An environmental engineer who created a system for efficient energy harvesting.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Bolt Jolt",
+      "Description": "Renowned for developing a high-voltage safety mechanism, preventing electrical accidents.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Flow Glow",
+      "Description": "A hydrodynamic engineer, creating more efficient water flow systems in urban areas.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Rockserpent",
+      "Description": "A mountain guide with an uncanny ability to predict and avoid rockslides.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Battlekrex",
+      "Description": "Known for leading victorious campaigns in the intergalactic gladiatorial arenas.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Bulkrend",
+      "Description": "Renowned for creating a seismic shockwave device used in mining operations on dense planets.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Steelthump",
+      "Description": "A bodyguard to interstellar dignitaries, known for his impenetrable defense.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Froth Frizz",
+      "Description": "A culinary genius who uses his unique froth machine to create out-of-this-world dishes.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Patchwork Puff",
+      "Description": "A fashion designer known for incorporating patchwork elements into high fashion.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Crystalvisage Daughter of Diamondlore",
+      "Description": "An artist whose work in crystal-infused paints has been celebrated in many worlds.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Radianceface Son of Brilliancecheek",
+      "Description": "A public speaker known for her radiant presence and captivating speeches.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Sparklegrim Son of Glitterbane",
+      "Description": "A warrior-poet whose tales of valor are as captivating as his sparkling armor.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Shardglint Daughter of Crystalgleam",
+      "Description": "A glassblower whose creations capture light in mesmerizing ways.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Radiantreach Son of Brightgrasp",
+      "Description": "An advocate for sustainable energy, harnessing natural light for power.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Shadowlurk Gloomstalker",
+      "Description": "A tracker renowned for his ability to move silently through the darkest forests.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Lyxalor Yykarn",
+      "Description": "An inventor of a new form of space-based agriculture for feeding colonies.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Fluoresce Shardgleam",
+      "Description": "A biologist specializing in the study of bioluminescent marine life.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Glitter Lighthue",
+      "Description": "An artist whose vibrant murals are inspired by the spectral colors of light.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Reflect Shardbeam",
+      "Description": "An engineer who developed a new type of beam that reflects light in multiple directions.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Radiance Shardfall",
+      "Description": "A sculptor whose reflective pieces create cascading light effects when illuminated.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Prism Beamglow",
+      "Description": "An inventor of a new type of light bulb that emits a warm, sun-like glow.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Dazzle Lightspiral",
+      "Description": "A visual artist known for her spiraling light installations that captivate viewers.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Sparkle Glintwave",
+      "Description": "A pyrotechnician famous for his sparkling, light-filled firework displays.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Ethereal Mindglow",
+      "Description": "Renowned for his research in astral projection and mental exploration.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Ghosteon Psychflare",
+      "Description": "A psychologist who uses psychic energy to heal emotional traumas.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Mystic Auraflash",
+      "Description": "A mystic renowned for his vibrant aura that can be seen and felt by others.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Soulflare Silentecho",
+      "Description": "A poet whose words resonate deeply, echoing in the soul long after they are spoken.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Wraithmind Silentbloom",
+      "Description": "A botanist who communicates with plants to understand their needs and growth patterns.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Ghostfade Etherwhirl",
+      "Description": "An artist whose works seem to fade in and out of existence, like a ghostly apparition.",
+      "Race": "zorax"
+    }
+  ],
+  "crewChiefEngineer": [
+    {
+      "Name": "Seacrest",
+      "Description": "A revered musician whose melodies are said to calm even the most turbulent seas.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Oceanmarch",
+      "Description": "A pioneer in deep-sea mining, extracting minerals without harming marine ecosystems.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Deepglaive",
+      "Description": "A visionary who designed an underwater city that harmonizes with marine ecosystems.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Flash Dash",
+      "Description": "Inventor of a high-speed, ultra-efficient light-based data transmission system.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Frame Blame",
+      "Description": "Known for their innovative blame analysis software, improving system reliability.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Fangloom",
+      "Description": "A skilled tracker, using his unique abilities to navigate treacherous, fog-laden landscapes.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Quartzhiss",
+      "Description": "Developed a method for extracting pure silicon from quartz using a novel technique.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Stoneglare",
+      "Description": "An astronomer who developed a technique to observe distant stars through dense atmospheres.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Pebblewrath",
+      "Description": "A landscape artist who creates serene rock gardens that mimic natural formations.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Brutek",
+      "Description": "A champion wrestler famous for his undefeated streak in the Galactic Grapple Tournament.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Steelgar",
+      "Description": "An engineer who designed the strongest steel alloy in the known universe.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Stronmard",
+      "Description": "A spacefarer renowned for enduring the harshest conditions in the galaxy.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Boulderbeat",
+      "Description": "A pioneer in the field of geological manipulation, able to trigger controlled quakes.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Mightyquake",
+      "Description": "A record-holder for lifting the heaviest weight ever recorded in a gravity well.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Rocko Gearmane",
+      "Description": "A bounty hunter known for his strength and ability to track down targets in urban jungles.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Plume Pluck",
+      "Description": "A renowned feather artist, creating intricate designs from mechanical and natural materials.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Arteye Son of Vandelay",
+      "Description": "An expert in interstellar art negotiation, renowned for his eye for rare artifacts.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Brightsight Daughter of Clearvision",
+      "Description": "A leading figure in the development of advanced visual clarity lenses.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Dazzleeye Son of Gleamstare",
+      "Description": "A comedian whose infectious smile is known to light up the darkest spaces.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Glowhand Daughter of Luminescencepalm",
+      "Description": "A healer whose therapeutic techniques involve the use of luminescent minerals.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Veilix Shadowfade",
+      "Description": "A fashion designer known for her clothing line that adapts to the wearer's environment.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Gloomstitch Silentprowl",
+      "Description": "A tailor known for his ability to sew cloaks that provide near-perfect camouflage.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Lyxkar Yxolon",
+      "Description": "An AI researcher developing sentient machines for deep space exploration.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yxarlyn Klyxon",
+      "Description": "A pioneer in the field of astro-engineering, developing new propulsion systems.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yykrox Xxalon",
+      "Description": "A writer known for his detailed accounts of life aboard space stations.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Yxarnar Klyxal",
+      "Description": "A specialist in creating sustainable ecosystems for space habitats.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Crystal Gleamshard",
+      "Description": "A glassmaker known for her stunning, light-reflective crystal sculptures.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Aurora Gleamflow",
+      "Description": "A photographer whose work captures the fleeting beauty of dawn and dusk.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Chroma Lightweaver",
+      "Description": "A graphic designer specializing in creating vivid, color-rich digital artworks.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Hue Cascade",
+      "Description": "A florist who arranges flowers in a way that their colors cascade like a rainbow.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Luster Raydance",
+      "Description": "A dance choreographer who incorporates laser lights into her performances.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Lightbeam Radiant",
+      "Description": "A photographer who captures the radiant beauty of light in natural settings.",
+      "Race": "zephyr"
+    }
+  ],
+  "crewCaptain": [
+    {
+      "Name": "Squidbane",
+      "Description": "A hunter of dangerous sea creatures, ensuring the safety of the underwater community.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Nautilore",
+      "Description": "A discoverer of a series of underwater caves filled with rare crystals.",
+      "Race": "craw"
+    },
+    {
+      "Name": "Chip Drip",
+      "Description": "An engineer who developed a new generation of microprocessors, enhancing computational speed.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Frame Game",
+      "Description": "Creator of a virtual reality platform that revolutionized the gaming industry.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Pixel Vixel",
+      "Description": "Designed a revolutionary pixel technology that dramatically enhanced display clarity.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Rack Stack",
+      "Description": "Creator of a modular storage system that drastically improved space utilization.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Core Lore",
+      "Description": "A visionary in core computing, enhancing processing power for complex simulations.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Boot Loot",
+      "Description": "Inventor of an ultra-fast booting system for computing devices.",
+      "Race": "eebeeb"
+    },
+    {
+      "Name": "Medusaripple",
+      "Description": "A poet whose writings capture the mystical and enigmatic nature of the ocean.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Slabfang",
+      "Description": "A stone carver known for his detailed and lifelike representations of wildlife.",
+      "Race": "gorgon"
+    },
+    {
+      "Name": "Brawntusk",
+      "Description": "A legendary blacksmith who crafts weapons capable of cleaving asteroids.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Ironmox",
+      "Description": "A commander of a fleet of indestructible warships, feared across the galaxies.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Densebrute",
+      "Description": "A survivalist who teaches techniques to endure extreme planetary conditions.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Masscrack",
+      "Description": "An architect specializing in constructing unbreakable vaults on high-security planets.",
+      "Race": "krell"
+    },
+    {
+      "Name": "Dollmaster Twizzle",
+      "Description": "A renowned puppeteer, creating intricate mechanical dolls that can perform complex movements.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Braid Blaze",
+      "Description": "A hairstylist who combines traditional braiding techniques with futuristic flair.",
+      "Race": "nyx"
+    },
+    {
+      "Name": "Crystalbrow Daughter of Diamondforehead",
+      "Description": "A historian specializing in the lore of crystalline formations across galaxies.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Prismhand Daughter of Lightfingers",
+      "Description": "A robotics engineer known for designing dexterous, light-sensitive robotic hands.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Shimmerbrain Daughter of Glimmerthought",
+      "Description": "A cognitive scientist whose research on thought patterns has won numerous awards.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Reflectrix Daughter of Mirrorshine",
+      "Description": "A teacher who uses reflective learning methods to engage her students.",
+      "Race": "veloix"
+    },
+    {
+      "Name": "Veilgloom Shadebringer",
+      "Description": "An advocate for preserving dark skies, campaigning against light pollution.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Shroudweave Darkveil",
+      "Description": "A craftsman who weaves intricate patterns that seem to shift in dim light.",
+      "Race": "vortron"
+    },
+    {
+      "Name": "Lyxonar Yxklyx",
+      "Description": "An astronaut who set a record for the longest solo spaceflight.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Xxarlyn Yykrox",
+      "Description": "A scientist who developed a method for terraforming barren planets.",
+      "Race": "yykkllyyxx"
+    },
+    {
+      "Name": "Lucid Prismshine",
+      "Description": "A crystallographer known for her research on the clarity and shine of prisms.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Glintshade Spectraview",
+      "Description": "A filmmaker known for his use of light and shadow to create dramatic visual effects.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Shimmer Starflare",
+      "Description": "An astrophysicist whose research focuses on the flares and bursts of distant stars.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Gleamshine Vibrant",
+      "Description": "An artist whose vibrant murals are known for their glowing, life-like quality.",
+      "Race": "zephyr"
+    },
+    {
+      "Name": "Telepathis Shadeweave",
+      "Description": "A weaver of psychic fabrics that can change appearance based on the wearer's thoughts.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Zorxal Echofreak",
+      "Description": "An entertainer known for his echo-like psychic performances that captivate audiences.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Phantasm Shadeecho",
+      "Description": "An author whose books seem to speak directly to the soul of the reader.",
+      "Race": "zorax"
+    },
+    {
+      "Name": "Palegaze Spiritwhisper",
+      "Description": "A healer known for her gentle gaze that brings peace and comfort to those she looks upon.",
+      "Race": "zorax"
+    }
+  ]
+}

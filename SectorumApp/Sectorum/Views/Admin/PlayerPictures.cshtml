@@ -1,0 +1,218 @@
+@model System.Data.DataTable
+
+@{
+    ViewBag.Title = "Moderate Player Pictures";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    string activeFilter = ViewBag.ActiveFilter as string ?? "Pending";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Moderate Player Pictures</h1>
+    <div class="btn-group" role="group">
+        <a href="@Url.Action("PlayerPictures", "Admin", new { status = "Pending" })" class="btn btn-outline-primary @(activeFilter == "Pending" ? "active" : "")">Pending</a>
+        <a href="@Url.Action("PlayerPictures", "Admin", new { status = "Approved" })" class="btn btn-outline-success @(activeFilter == "Approved" ? "active" : "")">Approved</a>
+        <a href="@Url.Action("PlayerPictures", "Admin", new { status = "Hidden" })" class="btn btn-outline-warning @(activeFilter == "Hidden" ? "active" : "")">Hidden</a>
+        <a href="@Url.Action("PlayerPictures", "Admin", new { status = "All" })" class="btn btn-outline-secondary @(activeFilter == "All" ? "active" : "")">All</a>
+    </div>
+</div>
+
+@Html.AntiForgeryToken()
+
+@if (Model.Rows.Count == 0)
+{
+    <div class="alert alert-info">No player pictures match the selected filter (@activeFilter).</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-sm align-middle">
+            <thead>
+                <tr>
+                    <th>Picture ID</th>
+                    <th>User</th>
+                    <th>Upload Date</th>
+                    <th>Image</th>
+                    <th>Current Approved</th>
+                    <th>Status</th>
+                    <th>Rejections</th>
+                    <th>Entitlement</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (System.Data.DataRow row in Model.Rows)
+                {
+                    int rejections = row["PriorRejections"] != DBNull.Value ? (int)row["PriorRejections"] : 0;
+                    string approvedKey = row["CurrentApprovedFileKey"] != DBNull.Value ? (string)row["CurrentApprovedFileKey"] : null;
+                    bool hasEntitlement = row["HasActiveEntitlement"] != DBNull.Value && (int)row["HasActiveEntitlement"] == 1;
+                    string modStatus = (string)row["ModerationStatus"];
+                    bool isBlocked = row["IsAbusiveBlocked"] != DBNull.Value && (bool)row["IsAbusiveBlocked"];
+                    string fileKey = row["FileKey"] != DBNull.Value ? (string)row["FileKey"] : null;
+
+                    <tr id="pic-row-@row["PictureID"]">
+                        <td>@row["PictureID"]</td>
+                        <td>@row["LoginID"] <small class="text-muted">(#@row["UserID"])</small></td>
+                        <td>@Convert.ToDateTime(row["SubmissionDate"]).ToString("g")</td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(fileKey))
+                            {
+                                <img src="/api/pictures/admin/@fileKey" width="64" height="64" class="img-thumbnail" />
+                            }
+                            else
+                            {
+                                <span class="text-muted">Deleted</span>
+                            }
+                        </td>
+                        <td>
+                            @if (approvedKey != null)
+                            {
+                                <img src="/api/pictures/admin/@approvedKey" width="64" height="64" class="img-thumbnail" />
+                            }
+                            else
+                            {
+                                <span class="text-muted">None</span>
+                            }
+                        </td>
+                        <td>
+                            @if (modStatus == "Approved")
+                            {
+                                <span class="badge bg-success">Approved</span>
+                            }
+                            else if (modStatus == "Pending")
+                            {
+                                <span class="badge bg-warning text-dark">Pending</span>
+                            }
+                            else if (modStatus == "Hidden")
+                            {
+                                <span class="badge bg-danger">Hidden</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">@modStatus</span>
+                            }
+                            @if (isBlocked)
+                            {
+                                <br /><span class="badge bg-dark">Hash Blocked</span>
+                            }
+                        </td>
+                        <td>
+                            @if (rejections > 0)
+                            {
+                                <span class="badge bg-warning text-dark">@rejections</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">0</span>
+                            }
+                        </td>
+                        <td>
+                            @if (hasEntitlement)
+                            {
+                                <span class="badge bg-success">Active</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">Inactive</span>
+                            }
+                        </td>
+                        <td>
+                            <div class="btn-group-vertical btn-group-sm">
+                                @if (modStatus == "Pending")
+                                {
+                                    <button class="btn btn-success" onclick="approvePicture(@row["PictureID"])">Approve</button>
+                                    <button class="btn btn-warning" onclick="rejectPicture(@row["PictureID"])">Reject</button>
+                                }
+                                @if (modStatus == "Approved")
+                                {
+                                    <button class="btn btn-warning" onclick="hidePicture(@row["PictureID"])">Hide</button>
+                                }
+                                @if (modStatus == "Hidden")
+                                {
+                                    <button class="btn btn-info" onclick="restorePicture(@row["PictureID"])">Restore</button>
+                                }
+                                <button class="btn btn-outline-danger" onclick="deletePictureFile(@row["PictureID"])">Delete File</button>
+                                <button class="btn btn-dark" onclick="blockPictureHash(@row["PictureID"])">Block Hash</button>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+<script>
+    function postPictureAction(url, values, callback) {
+        values.__RequestVerificationToken = $('input[name="__RequestVerificationToken"]').val();
+        $.post(url, values, callback);
+    }
+
+    function approvePicture(pictureId) {
+        if (!confirm('Approve this player picture?')) return;
+        postPictureAction('/Admin/ApprovePlayerPicture', { pictureId: pictureId }, function (res) {
+            if (res.success) {
+                location.reload();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function rejectPicture(pictureId) {
+        let reason = prompt('Reason for rejection:');
+        if (reason === null) return;
+        postPictureAction('/Admin/RejectPlayerPicture', { pictureId: pictureId, reason: reason }, function (res) {
+            if (res.success) {
+                location.reload();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function hidePicture(pictureId) {
+        let reason = prompt('Reason for hiding this approved picture (will remain hidden until explicitly restored):');
+        if (reason === null) return;
+        postPictureAction('/Admin/HidePlayerPicture', { pictureId: pictureId, reason: reason }, function (res) {
+            if (res.success) {
+                location.reload();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function restorePicture(pictureId) {
+        if (!confirm('Restore this hidden picture to Approved status?')) return;
+        postPictureAction('/Admin/RestorePlayerPicture', { pictureId: pictureId }, function (res) {
+            if (res.success) {
+                location.reload();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function deletePictureFile(pictureId) {
+        if (!confirm('DELETE the physical image file? The picture will be canceled and the file erased.')) return;
+        postPictureAction('/Admin/DeletePictureFile', { pictureId: pictureId }, function (res) {
+            if (res.success) {
+                location.reload();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+
+    function blockPictureHash(pictureId) {
+        let reason = prompt('BLOCK this image hash as abusive? Future uploads with this content hash will be rejected:');
+        if (reason === null) return;
+        postPictureAction('/Admin/BlockPictureHash', { pictureId: pictureId, reason: reason }, function (res) {
+            if (res.success) {
+                location.reload();
+            } else {
+                alert('Error: ' + res.message);
+            }
+        });
+    }
+</script>

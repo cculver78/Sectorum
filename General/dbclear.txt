@@ -1,0 +1,39 @@
+ -- drop all user defined stored procedures
+Declare @procName varchar(500) 
+Declare cur Cursor For Select [name] From sys.objects where type = 'p' 
+Open cur 
+Fetch Next From cur Into @procName 
+While @@fetch_status = 0 
+Begin 
+ Exec('drop procedure ' + @procName) 
+ Fetch Next From cur Into @procName 
+End
+Close cur 
+Deallocate cur 
+go
+
+--DROP TABLE Quest
+--DROP TABLE ServerProperties
+--DROP TABLE Feedback
+--DROP TABLE Roadmap
+--DROP TABLE MapNotes
+--DROP TABLE Bounty
+--DROP TABLE TavernWallMessage
+--DROP TABLE Email 
+--DROP TABLE Inventory 
+--DROP TABLE AlienClass
+--DROP TABLE Ship
+--DROP TABLE ShipClass 
+--DROP TABLE Port
+--DROP TABLE PlanetClass 
+--DROP TABLE Planet
+--DROP TABLE Warp 
+--DROP TABLE VisitedSectorData
+--DROP TABLE SectorItem
+--DROP TABLE Sector
+--DROP TABLE Player 
+--DROP TABLE Corporation 
+--DROP TABLE GalaxyProperties
+--DROP TABLE GalaxyLog
+--DROP TABLE ErrorLog
+--DROP TABLE Galaxy 

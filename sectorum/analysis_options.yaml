@@ -1,0 +1,22 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    avoid_relative_lib_imports: true  
+    always_use_package_imports: true
+    avoid_unnecessary_containers: false
+
+analyzer:
+  errors:
+    avoid_unnecessary_containers: ignore
+    slash_for_doc_comments: ignore
+    prefer_interpolation_to_compose_strings: ignore

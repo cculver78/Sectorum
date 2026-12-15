@@ -1,0 +1,177 @@
+@model Sectorum.Controllers.BillingViewModel
+
+@{
+    ViewBag.Title = "Billing Settings";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Stripe Billing Configuration</h1>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Settings Overview</h5>
+            </div>
+            <div class="card-body">
+                <p>
+                    These settings are stored securely in the database and override the values in <code>sectorum.config</code>.
+                    If a field is left empty, the system will fall back to reading from the configuration file.
+                </p>
+                <form id="billingForm">
+                    @Html.AntiForgeryToken()
+                    <div class="mb-3">
+                        <label for="StripeSecretKey" class="form-label fw-bold">Stripe API Secret Key <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control" id="StripeSecretKey" name="StripeSecretKey" value="@Model.StripeSecretKey" placeholder="sk_live_...">
+                        <div class="form-text">Starts with sk_live_ or sk_test_. Leave the masked value to keep the existing key.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="StripeWebhookSecret" class="form-label fw-bold">Stripe Webhook Secret <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control" id="StripeWebhookSecret" name="StripeWebhookSecret" value="@Model.StripeWebhookSecret" placeholder="whsec_...">
+                        <div class="form-text">Starts with whsec_. Leave the masked value to keep the existing key.</div>
+                    </div>
+
+                    <h5 class="mt-4 mb-3 border-bottom pb-2">Subscription Price IDs</h5>
+                    <p class="small text-muted">Enter the Stripe Price IDs for each subscription plan. Create these in the Stripe Dashboard first.</p>
+
+                    <div class="mb-3">
+                        <label for="PriceId" class="form-label fw-bold">Price ID: Private Galaxy Hosting <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control" id="PriceId" name="PriceId" value="@Model.PriceId" placeholder="price_...">
+                        <div class="form-text">The Stripe Price ID for the Private Galaxy Hosting subscription.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="SwarmPriceId" class="form-label fw-bold">Price ID: S.W.A.R.M. Access</label>
+                        <input type="text" class="form-control" id="SwarmPriceId" name="SwarmPriceId" value="@Model.SwarmPriceId" placeholder="price_...">
+                        <div class="form-text">The Stripe Price ID for the S.W.A.R.M. command interface subscription.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="BundlePriceId" class="form-label fw-bold">Price ID: Sectorum Bundle</label>
+                        <input type="text" class="form-control" id="BundlePriceId" name="BundlePriceId" value="@Model.BundlePriceId" placeholder="price_...">
+                        <div class="form-text">The Stripe Price ID for the combined Hosting + S.W.A.R.M. bundle subscription.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="CustomLogoPriceId" class="form-label fw-bold">Price ID: Custom Corporation Logo ($0.99 one-time)</label>
+                        <input type="text" class="form-control" id="CustomLogoPriceId" name="CustomLogoPriceId" value="@Model.CustomLogoPriceId" placeholder="price_...">
+                        <div class="form-text">The Stripe Price ID for the standalone $0.99 Custom Corporation Logo microtransaction.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="CustomPlayerPicturePriceId" class="form-label fw-bold">Price ID: Custom Player Picture ($1.00 one-time)</label>
+                        <input type="text" class="form-control" id="CustomPlayerPicturePriceId" name="CustomPlayerPicturePriceId" value="@Model.CustomPlayerPicturePriceId" placeholder="price_...">
+                        <div class="form-text">The Stripe Price ID for the standalone $1.00 account-wide Custom Player Picture microtransaction.</div>
+                    </div>
+
+                    <h5 class="mt-4 mb-3 border-bottom pb-2">Name a Star Credit Packs</h5>
+                    <div class="mb-3">
+                        <label for="StarNaming1PriceId" class="form-label fw-bold">Price ID: 1 Star Naming Credit ($1.00 one-time)</label>
+                        <input type="text" class="form-control" id="StarNaming1PriceId" name="StarNaming1PriceId" value="@Model.StarNaming1PriceId" placeholder="price_...">
+                    </div>
+                    <div class="mb-3">
+                        <label for="StarNaming5PriceId" class="form-label fw-bold">Price ID: 5 Star Naming Credits ($4.00 one-time)</label>
+                        <input type="text" class="form-control" id="StarNaming5PriceId" name="StarNaming5PriceId" value="@Model.StarNaming5PriceId" placeholder="price_...">
+                    </div>
+
+                    <h5 class="mt-4 mb-3 border-bottom pb-2">Cosmetic Visual Themes ($1.00 target, one-time each)</h5>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="ThemeAmberTerminalPriceId" class="form-label fw-bold">Price ID: Theme — Amber Terminal</label>
+                            <input type="text" class="form-control" id="ThemeAmberTerminalPriceId" name="ThemeAmberTerminalPriceId" value="@Model.ThemeAmberTerminalPriceId" placeholder="price_...">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="ThemeGreenPhosphorPriceId" class="form-label fw-bold">Price ID: Theme — Green Phosphor</label>
+                            <input type="text" class="form-control" id="ThemeGreenPhosphorPriceId" name="ThemeGreenPhosphorPriceId" value="@Model.ThemeGreenPhosphorPriceId" placeholder="price_...">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="ThemeFederationBluePriceId" class="form-label fw-bold">Price ID: Theme — Federation Blue</label>
+                            <input type="text" class="form-control" id="ThemeFederationBluePriceId" name="ThemeFederationBluePriceId" value="@Model.ThemeFederationBluePriceId" placeholder="price_...">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="ThemeNebulaPurplePriceId" class="form-label fw-bold">Price ID: Theme — Nebula Purple</label>
+                            <input type="text" class="form-control" id="ThemeNebulaPurplePriceId" name="ThemeNebulaPurplePriceId" value="@Model.ThemeNebulaPurplePriceId" placeholder="price_...">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="ThemeCrimsonPiratePriceId" class="form-label fw-bold">Price ID: Theme — Crimson / Pirate</label>
+                            <input type="text" class="form-control" id="ThemeCrimsonPiratePriceId" name="ThemeCrimsonPiratePriceId" value="@Model.ThemeCrimsonPiratePriceId" placeholder="price_...">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="ThemeRetroBbsPriceId" class="form-label fw-bold">Price ID: Theme — Retro BBS</label>
+                            <input type="text" class="form-control" id="ThemeRetroBbsPriceId" name="ThemeRetroBbsPriceId" value="@Model.ThemeRetroBbsPriceId" placeholder="price_...">
+                        </div>
+                    </div>
+
+                    <h5 class="mt-4 mb-3 border-bottom pb-2">Redirect URLs (Optional)</h5>
+                    <p class="small text-muted">Leave blank to use defaults configured in sectorum.config.</p>
+
+                    <div class="mb-3">
+                        <label for="CheckoutSuccessUrl" class="form-label">Checkout Success URL</label>
+                        <input type="text" class="form-control" id="CheckoutSuccessUrl" name="CheckoutSuccessUrl" value="@Model.CheckoutSuccessUrl" placeholder="https://game.sectorum.net/billing/success">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="CheckoutCancelUrl" class="form-label">Checkout Cancel URL</label>
+                        <input type="text" class="form-control" id="CheckoutCancelUrl" name="CheckoutCancelUrl" value="@Model.CheckoutCancelUrl" placeholder="https://game.sectorum.net/billing/cancel">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="BillingPortalReturnUrl" class="form-label">Billing Portal Return URL</label>
+                        <input type="text" class="form-control" id="BillingPortalReturnUrl" name="BillingPortalReturnUrl" value="@Model.BillingPortalReturnUrl" placeholder="https://game.sectorum.net/billing/portal_return">
+                    </div>
+
+                    <div class="mt-4">
+                        <button type="button" class="btn btn-primary px-4" id="btnSave">Save Settings</button>
+                        <span id="saveStatus" class="ms-3 fw-bold"></span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const btnSave = document.getElementById('btnSave');
+        const saveStatus = document.getElementById('saveStatus');
+
+        btnSave.addEventListener('click', async function () {
+            btnSave.disabled = true;
+            saveStatus.innerHTML = '<span class="spinner-border spinner-border-sm text-primary" role="status"></span> Saving...';
+            saveStatus.className = 'ms-3';
+
+            const formData = new FormData(document.getElementById('billingForm'));
+            const data = new URLSearchParams(formData);
+
+            try {
+                const response = await fetch('@Url.Action("SaveBillingSettings", "Admin")', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: data
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    saveStatus.textContent = 'Settings saved successfully!';
+                    saveStatus.className = 'ms-3 text-success fw-bold';
+                    setTimeout(() => { saveStatus.textContent = ''; }, 3000);
+                } else {
+                    saveStatus.textContent = 'Error: ' + result.message;
+                    saveStatus.className = 'ms-3 text-danger fw-bold';
+                }
+            } catch (err) {
+                saveStatus.textContent = 'A network error occurred.';
+                saveStatus.className = 'ms-3 text-danger fw-bold';
+                console.error(err);
+            } finally {
+                btnSave.disabled = false;
+            }
+        });
+    });
+</script>

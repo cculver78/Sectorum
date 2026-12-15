@@ -1,0 +1,49 @@
+@model System.Data.DataTable
+@{
+    ViewBag.Title = "Users";
+    var tableName = "SectorumUser";
+    var keyColumn = "UserID";
+    // Only these columns are editable for SectorumUser
+    var editableColumns = new HashSet<string>(StringComparer.OrdinalIgnoreCase) 
+        { "LoginID", "IsSuperAdmin", "Active", "Email", "EmailVerified", "EmailVerificationToken" };
+    var keyColumnIndex = -1;
+    for (int i = 0; i < Model.Columns.Count; i++)
+    {
+        if (Model.Columns[i].ColumnName.Equals(keyColumn, StringComparison.OrdinalIgnoreCase))
+        {
+            keyColumnIndex = i;
+            break;
+        }
+    }
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Users</h1>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-striped table-sm" data-table="@tableName" data-key-column="@keyColumn">
+        <thead>
+            <tr>
+                @foreach (System.Data.DataColumn col in Model.Columns)
+                {
+                    <th data-column="@col.ColumnName">@col.ColumnName</th>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (System.Data.DataRow row in Model.Rows)
+            {
+                var keyValue = keyColumnIndex >= 0 ? row[keyColumnIndex]?.ToString() : "";
+                <tr data-key="@keyValue">
+                    @for (int i = 0; i < row.ItemArray.Length; i++)
+                    {
+                        var colName = Model.Columns[i].ColumnName;
+                        var isEditable = editableColumns.Contains(colName);
+                        <td data-column="@colName" data-editable="@(isEditable ? "true" : "false")">@row.ItemArray[i]</td>
+                    }
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

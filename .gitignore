@@ -1,0 +1,132 @@
+# Sectorum - Global Git Ignore Rules
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+sectorum.config
+secrets.json
+credentials.json
+service-account*.json
+.git-credentials
+.npmrc
+.netrc
+.htpasswd
+
+# Certificates and private keys
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.snk
+id_rsa
+id_ed25519
+
+# SQL Server databases and backups
+*.bak
+*.trn
+*.mdf
+*.ndf
+*.ldf
+*.bacpac
+*.dacpac
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+
+# Runtime data and logs
+*.log
+logs/
+Logs/
+SectorumData/
+session.json
+*.dmp
+
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pubxml.user
+packages/
+TestResults/
+
+# Node.js / React / Vite
+node_modules/
+dist/
+dist-desktop/
+coverage/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Tauri / Rust
+target/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/ephemeral/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.orig
+*.old
+*.backup
+*.bkp
+*.save
+
+# Archives and installers
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.msi
+
+# Compiled deployment output
+/SectorumApp/Publish/
+
+# Local deployment credentials
+*.publishsettings
+*.pubxml
+*.rdp
+
+# Third-party executable installers
+/BaseInstallers/*.exe
+/BaseInstallers/*.msi

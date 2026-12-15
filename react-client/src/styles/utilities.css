@@ -1,0 +1,67 @@
+/* Reusable Utility Classes */
+
+.font-mono {
+  font-family: var(--sectorum-font-mono) !important;
+}
+
+.font-display {
+  font-family: var(--sectorum-font-display) !important;
+}
+
+.text-muted {
+  color: var(--sectorum-text-muted) !important;
+}
+
+.text-primary {
+  color: var(--sectorum-primary) !important;
+}
+
+.text-amber {
+  color: var(--sectorum-amber) !important;
+}
+
+.text-gold {
+  color: var(--sectorum-gold) !important;
+}
+
+.text-success {
+  color: var(--sectorum-success) !important;
+}
+
+.text-danger {
+  color: var(--sectorum-danger) !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.spinning {
+  animation: sectorum-spin 700ms linear infinite;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.text-left {
+  text-align: left !important;
+}
+
+.text-right {
+  text-align: right !important;
+}

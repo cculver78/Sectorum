@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Sectorum Admin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        body { font-size: .875rem; }
+        .sidebar {
+            height: 100vh;
+            width: 250px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding-top: 4rem; 
+            background-color: #f8f9fa;
+            border-right: 1px solid #dee2e6;
+        }
+        .main-content {
+            margin-left: 250px;
+            padding: 2rem;
+            width: calc(100% - 250px);
+            min-height: 100vh;
+        }
+        .nav-link { color: #333; }
+        .nav-link.active { font-weight: bold; color: #0d6efd; }
+        .table-responsive {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            border: 1px solid #dee2e6;
+            margin-bottom: 1rem;
+        }
+        .table-responsive table {
+            white-space: nowrap;
+            width: auto;
+            min-width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar d-flex flex-column p-3">
+    <a href="@Url.Action("Index", "Admin")" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-dark text-decoration-none">
+        <span class="fs-4">Sectorum Admin</span>
+    </a>
+    <hr>
+    <ul class="nav nav-pills flex-column mb-auto">
+        <li class="nav-item">
+            <a href="@Url.Action("Index", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Index" ? "active" : "")">
+                <i class="bi bi-speedometer2 me-2"></i> Dashboard
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Users", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Users" ? "active" : "")">
+                <i class="bi bi-people me-2"></i> Users
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Subscriptions", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Subscriptions" ? "active" : "")">
+                <i class="bi bi-receipt me-2"></i> Subscriptions
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Players", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Players" ? "active" : "")">
+                <i class="bi bi-controller me-2"></i> Players
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Ships", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Ships" ? "active" : "")">
+                <i class="bi bi-rocket me-2"></i> Ships
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Planets", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Planets" ? "active" : "")">
+                <i class="bi bi-globe me-2"></i> Planets
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Sectors", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Sectors" ? "active" : "")">
+                <i class="bi bi-grid-3x3 me-2"></i> Sectors
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Fighters", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Fighters" ? "active" : "")">
+                <i class="bi bi-airplane me-2"></i> Fighters
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Mines", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Mines" ? "active" : "")">
+                <i class="bi bi-radioactive me-2"></i> Mines
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Ports", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Ports" ? "active" : "")">
+                <i class="bi bi-building me-2"></i> Ports
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("BanPlayer", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "BanPlayer" ? "active" : "") text-danger">
+                <i class="bi bi-slash-circle me-2"></i> Ban Player
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Logos", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Logos" ? "active" : "")">
+                <i class="bi bi-image me-2"></i> Logos
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("PlayerPictures", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "PlayerPictures" ? "active" : "")">
+                <i class="bi bi-person-bounding-box me-2"></i> Player Pictures
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("NamedStars", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "NamedStars" ? "active" : "")">
+                <i class="bi bi-stars me-2"></i> Named Stars
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("RoadmapVotes", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "RoadmapVotes" ? "active" : "")">
+                <i class="bi bi-list-check me-2"></i> Roadmap Votes
+            </a>
+        </li>
+        <li>
+            <a href="@Url.Action("Billing", "Admin")" class="nav-link @(ViewContext.RouteData.Values["Action"].ToString() == "Billing" ? "active" : "")">
+                <i class="bi bi-credit-card me-2"></i> Billing
+            </a>
+        </li>
+    </ul>
+    <hr>
+    <div>
+        <a href="@Url.Action("Logout", "Admin")" class="d-flex align-items-center link-dark text-decoration-none">
+             <i class="bi bi-box-arrow-right me-2"></i> Sign out
+        </a>
+    </div>
+</div>
+
+<div class="main-content">
+    @RenderBody()
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Force highlight on row and all cells, overriding Bootstrap stripes */
+        tr.sectorum-highlight, 
+        tr.sectorum-highlight > td, 
+        tr.sectorum-highlight > th {
+            background-color: #fff3cd !important; /* Brighter yellow highlight */
+            --bs-table-accent-bg: #fff3cd !important; /* Override BS5 variable */
+            color: #664d03 !important;
+        }
+        
+        th[onclick], th.sortable {
+            cursor: pointer;
+            user-select: none;
+        }
+        th[onclick]:hover, th.sortable:hover {
+            background-color: #e9ecef;
+        }
+        tbody tr {
+            cursor: pointer;
+        }
+        td[data-editable="true"] {
+            cursor: text;
+        }
+        td[data-editable="true"]:hover {
+            background-color: #e3f2fd !important;
+        }
+    </style>
+    <script>
+        // Store the update URL for AJAX calls
+        var adminUpdateCellUrl = '@Url.Action("UpdateCell", "Admin")';
+        document.addEventListener('DOMContentLoaded', function () {
+            const getCellValue = (tr, idx) => tr.children[idx].innerText || tr.children[idx].textContent;
+
+            const comparer = (idx, asc) => (a, b) => ((v1, v2) =>
+                v1 !== '' && v2 !== '' && !isNaN(v1) && !isNaN(v2) ? v1 - v2 : v1.toString().localeCompare(v2)
+            )(getCellValue(asc ? a : b, idx), getCellValue(asc ? b : a, idx));
+
+            // Column Sorting
+            document.querySelectorAll('th').forEach(th => {
+                th.classList.add('sortable'); // Ensure cursor pointer
+                th.addEventListener('click', (() => {
+                    const table = th.closest('table');
+                    const tbody = table.querySelector('tbody');
+                    Array.from(tbody.querySelectorAll('tr'))
+                        .sort(comparer(Array.from(th.parentNode.children).indexOf(th), this.asc = !this.asc))
+                        .forEach(tr => tbody.appendChild(tr));
+                    
+                    // Icon updates
+                    document.querySelectorAll('th i').forEach(i => i.remove()); 
+                    const icon = document.createElement('i');
+                    icon.className = this.asc ? 'bi bi-arrow-up-short ms-1' : 'bi bi-arrow-down-short ms-1';
+                    th.appendChild(icon);
+                }));
+            });
+
+            // Row Highlighting (Event Delegation)
+            document.querySelector('body').addEventListener('click', function(e) {
+                const tr = e.target.closest('tbody tr');
+                if (tr && !e.target.closest('input')) {
+                    // Check if current row is already selected
+                    const isSelected = tr.classList.contains('sectorum-highlight');
+                    
+                    // Remove highlight from ALL rows
+                    document.querySelectorAll('.sectorum-highlight').forEach(r => {
+                       r.classList.remove('sectorum-highlight');
+                    });
+
+                    // If it wasn't selected before, select it now
+                    if (!isSelected) {
+                        tr.classList.add('sectorum-highlight');
+                    }
+                }
+            });
+
+            // Inline Cell Editing
+            document.querySelectorAll('td[data-editable="true"]').forEach(td => {
+                td.addEventListener('dblclick', function(e) {
+                    e.stopPropagation();
+                    
+                    // Don't create another input if already editing
+                    if (td.querySelector('input')) return;
+                    
+                    const originalValue = td.textContent;
+                    const columnName = td.dataset.column;
+                    const tr = td.closest('tr');
+                    const table = td.closest('table');
+                    const tableName = table.dataset.table;
+                    const keyValue = tr.dataset.key;
+                    
+                    // Create input
+                    const input = document.createElement('input');
+                    input.type = 'text';
+                    input.className = 'form-control form-control-sm';
+                    input.value = originalValue;
+                    input.style.margin = '-0.25rem';
+                    input.style.width = 'calc(100% + 0.5rem)';
+                    
+                    td.textContent = '';
+                    td.appendChild(input);
+                    input.focus();
+                    input.select();
+                    
+                    const saveCell = async () => {
+                        const newValue = input.value;
+                        if (newValue === originalValue) {
+                            td.textContent = originalValue;
+                            return;
+                        }
+                        
+                        // Show loading
+                        td.innerHTML = '<span class="spinner-border spinner-border-sm" role="status"></span>';
+                        
+                        try {
+                            const response = await fetch(adminUpdateCellUrl, {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/x-www-form-urlencoded',
+                                },
+                                body: `tableName=${encodeURIComponent(tableName)}&columnName=${encodeURIComponent(columnName)}&value=${encodeURIComponent(newValue)}&keyValue=${encodeURIComponent(keyValue)}`
+                            });
+                            
+                            const result = await response.json();
+                            
+                            if (result.success) {
+                                td.textContent = newValue;
+                                td.style.backgroundColor = '#d4edda';
+                                setTimeout(() => td.style.backgroundColor = '', 1000);
+                            } else {
+                                td.textContent = originalValue;
+                                td.style.backgroundColor = '#f8d7da';
+                                setTimeout(() => td.style.backgroundColor = '', 1000);
+                                console.error('Update failed:', result.error);
+                                alert('Failed to save: ' + result.error);
+                            }
+                        } catch (err) {
+                            td.textContent = originalValue;
+                            td.style.backgroundColor = '#f8d7da';
+                            setTimeout(() => td.style.backgroundColor = '', 1000);
+                            console.error('Update error:', err);
+                            alert('Error saving changes');
+                        }
+                    };
+                    
+                    const cancelEdit = () => {
+                        td.textContent = originalValue;
+                    };
+                    
+                    input.addEventListener('keydown', function(e) {
+                        if (e.key === 'Enter') {
+                            e.preventDefault();
+                            saveCell();
+                        } else if (e.key === 'Escape') {
+                            e.preventDefault();
+                            cancelEdit();
+                        }
+                    });
+                    
+                    input.addEventListener('blur', function() {
+                        // Small delay to allow for Enter key processing
+                        setTimeout(() => {
+                            if (td.contains(input)) {
+                                saveCell();
+                            }
+                        }, 100);
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
